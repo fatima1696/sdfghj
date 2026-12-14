@@ -1,0 +1,151 @@
+{
+  "duration": 157.4209,
+  "anchors": {
+    "juggling": 12.58,
+    "grew": 16.66,
+    "habit1": 20.94,
+    "habit2": 38.8,
+    "habit3": 54.94,
+    "habit4": 69.4,
+    "habit5": 86.06,
+    "habit6": 102.94,
+    "habit7": 117.78,
+    "habit8": 127.46,
+    "takeaway": 105.0,
+    "outro": 154.04
+  },
+  "cues": [
+    {
+      "file": "whoosh_in.wav",
+      "time": 0.12
+    },
+    {
+      "file": "juggle_bounce.wav",
+      "time": 12.43
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 16.66
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 20.82
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 20.990000000000002
+    },
+    {
+      "file": "toothbrush_scrub.wav",
+      "time": 22.34
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 25.14
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 38.68
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 38.849999999999994
+    },
+    {
+      "file": "cold_shower.wav",
+      "time": 40.3
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 44.38
+    },
+    {
+      "file": "whoosh_in.wav",
+      "time": 54.839999999999996
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 54.989999999999995
+    },
+    {
+      "file": "yawn_swell.wav",
+      "time": 56.14
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 69.28
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 69.45
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 76.22
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 85.94
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 86.11
+    },
+    {
+      "file": "shock_zap.wav",
+      "time": 98.32
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 102.82
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 102.99
+    },
+    {
+      "file": "heartbeat_thump.wav",
+      "time": 107.22
+    },
+    {
+      "file": "whoosh_in.wav",
+      "time": 117.68
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 117.83
+    },
+    {
+      "file": "water_splash.wav",
+      "time": 118.68
+    },
+    {
+      "file": "heartbeat_thump.wav",
+      "time": 121.96
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 127.33999999999999
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 127.50999999999999
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 134.98
+    },
+    {
+      "file": "whoosh_in.wav",
+      "time": 104.9
+    },
+    {
+      "file": "neural_chime.wav",
+      "time": 106.4
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 154.04
+    }
+  ]
+}
