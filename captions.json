@@ -1,0 +1,5686 @@
+{
+  "audio": "audio/voiceover.mp3",
+  "duration": 157.4209,
+  "fps": 30,
+  "totalFrames": 4723,
+  "language": "en",
+  "wordCount": 440,
+  "phraseCount": 132,
+  "phrases": [
+    {
+      "start": 0.0,
+      "end": 1.48,
+      "text": "Here are eight science-backed",
+      "words": [
+        {
+          "word": "Here",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "are",
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "word": "eight",
+          "start": 0.46,
+          "end": 0.66
+        },
+        {
+          "word": "science-backed",
+          "start": 0.66,
+          "end": 1.48
+        }
+      ],
+      "displayEnd": 1.48
+    },
+    {
+      "start": 1.48,
+      "end": 3.04,
+      "text": "habits that physically rewire",
+      "words": [
+        {
+          "word": "habits",
+          "start": 1.48,
+          "end": 1.9
+        },
+        {
+          "word": "that",
+          "start": 1.9,
+          "end": 2.16
+        },
+        {
+          "word": "physically",
+          "start": 2.16,
+          "end": 2.5
+        },
+        {
+          "word": "rewire",
+          "start": 2.5,
+          "end": 3.04
+        }
+      ],
+      "displayEnd": 3.04
+    },
+    {
+      "start": 3.04,
+      "end": 3.58,
+      "text": "your brain,",
+      "words": [
+        {
+          "word": "your",
+          "start": 3.04,
+          "end": 3.24
+        },
+        {
+          "word": "brain,",
+          "start": 3.24,
+          "end": 3.58
+        }
+      ],
+      "displayEnd": 3.8
+    },
+    {
+      "start": 3.96,
+      "end": 4.7,
+      "text": "and most of them",
+      "words": [
+        {
+          "word": "and",
+          "start": 3.96,
+          "end": 4.16
+        },
+        {
+          "word": "most",
+          "start": 4.16,
+          "end": 4.38
+        },
+        {
+          "word": "of",
+          "start": 4.38,
+          "end": 4.56
+        },
+        {
+          "word": "them",
+          "start": 4.56,
+          "end": 4.7
+        }
+      ],
+      "displayEnd": 4.7
+    },
+    {
+      "start": 4.7,
+      "end": 5.44,
+      "text": "take less than",
+      "words": [
+        {
+          "word": "take",
+          "start": 4.7,
+          "end": 4.94
+        },
+        {
+          "word": "less",
+          "start": 4.94,
+          "end": 5.22
+        },
+        {
+          "word": "than",
+          "start": 5.22,
+          "end": 5.44
+        }
+      ],
+      "displayEnd": 5.44
+    },
+    {
+      "start": 5.44,
+      "end": 5.7,
+      "text": "a minute.",
+      "words": [
+        {
+          "word": "a",
+          "start": 5.44,
+          "end": 5.54
+        },
+        {
+          "word": "minute.",
+          "start": 5.54,
+          "end": 5.7
+        }
+      ],
+      "displayEnd": 5.92
+    },
+    {
+      "start": 6.2,
+      "end": 7.46,
+      "text": "Your brain reshapes itself",
+      "words": [
+        {
+          "word": "Your",
+          "start": 6.2,
+          "end": 6.28
+        },
+        {
+          "word": "brain",
+          "start": 6.28,
+          "end": 6.58
+        },
+        {
+          "word": "reshapes",
+          "start": 6.58,
+          "end": 7.12
+        },
+        {
+          "word": "itself",
+          "start": 7.12,
+          "end": 7.46
+        }
+      ],
+      "displayEnd": 7.46
+    },
+    {
+      "start": 7.46,
+      "end": 8.84,
+      "text": "around whatever you repeat,",
+      "words": [
+        {
+          "word": "around",
+          "start": 7.46,
+          "end": 7.8
+        },
+        {
+          "word": "whatever",
+          "start": 7.8,
+          "end": 8.18
+        },
+        {
+          "word": "you",
+          "start": 8.18,
+          "end": 8.4
+        },
+        {
+          "word": "repeat,",
+          "start": 8.4,
+          "end": 8.84
+        }
+      ],
+      "displayEnd": 9.12
+    },
+    {
+      "start": 9.12,
+      "end": 11.08,
+      "text": "a process called neuroplasticity.",
+      "words": [
+        {
+          "word": "a",
+          "start": 9.12,
+          "end": 9.24
+        },
+        {
+          "word": "process",
+          "start": 9.24,
+          "end": 9.66
+        },
+        {
+          "word": "called",
+          "start": 9.66,
+          "end": 10.06
+        },
+        {
+          "word": "neuroplasticity.",
+          "start": 10.06,
+          "end": 11.08
+        }
+      ],
+      "displayEnd": 11.3
+    },
+    {
+      "start": 11.66,
+      "end": 13.0,
+      "text": "When adults practiced juggling",
+      "words": [
+        {
+          "word": "When",
+          "start": 11.66,
+          "end": 11.76
+        },
+        {
+          "word": "adults",
+          "start": 11.76,
+          "end": 12.1
+        },
+        {
+          "word": "practiced",
+          "start": 12.1,
+          "end": 12.58
+        },
+        {
+          "word": "juggling",
+          "start": 12.58,
+          "end": 13.0
+        }
+      ],
+      "displayEnd": 13.0
+    },
+    {
+      "start": 13.0,
+      "end": 13.8,
+      "text": "for three months,",
+      "words": [
+        {
+          "word": "for",
+          "start": 13.0,
+          "end": 13.26
+        },
+        {
+          "word": "three",
+          "start": 13.26,
+          "end": 13.5
+        },
+        {
+          "word": "months,",
+          "start": 13.5,
+          "end": 13.8
+        }
+      ],
+      "displayEnd": 14.02
+    },
+    {
+      "start": 14.24,
+      "end": 15.42,
+      "text": "brain scans showed the",
+      "words": [
+        {
+          "word": "brain",
+          "start": 14.24,
+          "end": 14.42
+        },
+        {
+          "word": "scans",
+          "start": 14.42,
+          "end": 14.9
+        },
+        {
+          "word": "showed",
+          "start": 14.9,
+          "end": 15.24
+        },
+        {
+          "word": "the",
+          "start": 15.24,
+          "end": 15.42
+        }
+      ],
+      "displayEnd": 15.42
+    },
+    {
+      "start": 15.42,
+      "end": 16.66,
+      "text": "area that tracks movement",
+      "words": [
+        {
+          "word": "area",
+          "start": 15.42,
+          "end": 15.74
+        },
+        {
+          "word": "that",
+          "start": 15.74,
+          "end": 15.96
+        },
+        {
+          "word": "tracks",
+          "start": 15.96,
+          "end": 16.24
+        },
+        {
+          "word": "movement",
+          "start": 16.24,
+          "end": 16.66
+        }
+      ],
+      "displayEnd": 16.66
+    },
+    {
+      "start": 16.66,
+      "end": 17.54,
+      "text": "actually grew.",
+      "words": [
+        {
+          "word": "actually",
+          "start": 16.66,
+          "end": 17.18
+        },
+        {
+          "word": "grew.",
+          "start": 17.18,
+          "end": 17.54
+        }
+      ],
+      "displayEnd": 17.76
+    },
+    {
+      "start": 18.06,
+      "end": 18.8,
+      "text": "When they stopped,",
+      "words": [
+        {
+          "word": "When",
+          "start": 18.06,
+          "end": 18.22
+        },
+        {
+          "word": "they",
+          "start": 18.22,
+          "end": 18.36
+        },
+        {
+          "word": "stopped,",
+          "start": 18.36,
+          "end": 18.8
+        }
+      ],
+      "displayEnd": 19.02
+    },
+    {
+      "start": 19.2,
+      "end": 20.32,
+      "text": "it shrank right back.",
+      "words": [
+        {
+          "word": "it",
+          "start": 19.2,
+          "end": 19.32
+        },
+        {
+          "word": "shrank",
+          "start": 19.32,
+          "end": 19.62
+        },
+        {
+          "word": "right",
+          "start": 19.62,
+          "end": 19.9
+        },
+        {
+          "word": "back.",
+          "start": 19.9,
+          "end": 20.32
+        }
+      ],
+      "displayEnd": 20.54
+    },
+    {
+      "start": 20.94,
+      "end": 21.38,
+      "text": "Number one,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 20.94,
+          "end": 21.0
+        },
+        {
+          "word": "one,",
+          "start": 21.0,
+          "end": 21.38
+        }
+      ],
+      "displayEnd": 21.62
+    },
+    {
+      "start": 21.62,
+      "end": 22.46,
+      "text": "brush your teeth with",
+      "words": [
+        {
+          "word": "brush",
+          "start": 21.62,
+          "end": 21.78
+        },
+        {
+          "word": "your",
+          "start": 21.78,
+          "end": 21.98
+        },
+        {
+          "word": "teeth",
+          "start": 21.98,
+          "end": 22.22
+        },
+        {
+          "word": "with",
+          "start": 22.22,
+          "end": 22.46
+        }
+      ],
+      "displayEnd": 22.46
+    },
+    {
+      "start": 22.46,
+      "end": 23.68,
+      "text": "your non-dominant hand.",
+      "words": [
+        {
+          "word": "your",
+          "start": 22.46,
+          "end": 22.64
+        },
+        {
+          "word": "non-dominant",
+          "start": 22.64,
+          "end": 23.3
+        },
+        {
+          "word": "hand.",
+          "start": 23.3,
+          "end": 23.68
+        }
+      ],
+      "displayEnd": 23.9
+    },
+    {
+      "start": 24.36,
+      "end": 25.44,
+      "text": "Your brain can't run",
+      "words": [
+        {
+          "word": "Your",
+          "start": 24.36,
+          "end": 24.48
+        },
+        {
+          "word": "brain",
+          "start": 24.48,
+          "end": 24.8
+        },
+        {
+          "word": "can't",
+          "start": 24.8,
+          "end": 25.28
+        },
+        {
+          "word": "run",
+          "start": 25.28,
+          "end": 25.44
+        }
+      ],
+      "displayEnd": 25.44
+    },
+    {
+      "start": 25.44,
+      "end": 26.36,
+      "text": "on autopilot,",
+      "words": [
+        {
+          "word": "on",
+          "start": 25.44,
+          "end": 25.66
+        },
+        {
+          "word": "autopilot,",
+          "start": 25.66,
+          "end": 26.36
+        }
+      ],
+      "displayEnd": 26.54
+    },
+    {
+      "start": 26.54,
+      "end": 27.46,
+      "text": "so it's forced to",
+      "words": [
+        {
+          "word": "so",
+          "start": 26.54,
+          "end": 26.82
+        },
+        {
+          "word": "it's",
+          "start": 26.82,
+          "end": 27.0
+        },
+        {
+          "word": "forced",
+          "start": 27.0,
+          "end": 27.2
+        },
+        {
+          "word": "to",
+          "start": 27.2,
+          "end": 27.46
+        }
+      ],
+      "displayEnd": 27.46
+    },
+    {
+      "start": 27.46,
+      "end": 28.34,
+      "text": "focus on every",
+      "words": [
+        {
+          "word": "focus",
+          "start": 27.46,
+          "end": 27.76
+        },
+        {
+          "word": "on",
+          "start": 27.76,
+          "end": 28.02
+        },
+        {
+          "word": "every",
+          "start": 28.02,
+          "end": 28.34
+        }
+      ],
+      "displayEnd": 28.34
+    },
+    {
+      "start": 28.34,
+      "end": 29.12,
+      "text": "single stroke.",
+      "words": [
+        {
+          "word": "single",
+          "start": 28.34,
+          "end": 28.66
+        },
+        {
+          "word": "stroke.",
+          "start": 28.66,
+          "end": 29.12
+        }
+      ],
+      "displayEnd": 29.34
+    },
+    {
+      "start": 29.6,
+      "end": 30.5,
+      "text": "In one study,",
+      "words": [
+        {
+          "word": "In",
+          "start": 29.6,
+          "end": 29.9
+        },
+        {
+          "word": "one",
+          "start": 29.9,
+          "end": 30.12
+        },
+        {
+          "word": "study,",
+          "start": 30.12,
+          "end": 30.5
+        }
+      ],
+      "displayEnd": 30.72
+    },
+    {
+      "start": 30.96,
+      "end": 31.72,
+      "text": "people with a short",
+      "words": [
+        {
+          "word": "people",
+          "start": 30.96,
+          "end": 31.12
+        },
+        {
+          "word": "with",
+          "start": 31.12,
+          "end": 31.34
+        },
+        {
+          "word": "a",
+          "start": 31.34,
+          "end": 31.46
+        },
+        {
+          "word": "short",
+          "start": 31.46,
+          "end": 31.72
+        }
+      ],
+      "displayEnd": 31.72
+    },
+    {
+      "start": 31.72,
+      "end": 33.36,
+      "text": "temper did everyday tasks",
+      "words": [
+        {
+          "word": "temper",
+          "start": 31.72,
+          "end": 32.12
+        },
+        {
+          "word": "did",
+          "start": 32.12,
+          "end": 32.38
+        },
+        {
+          "word": "everyday",
+          "start": 32.38,
+          "end": 32.78
+        },
+        {
+          "word": "tasks",
+          "start": 32.78,
+          "end": 33.36
+        }
+      ],
+      "displayEnd": 33.36
+    },
+    {
+      "start": 33.36,
+      "end": 34.4,
+      "text": "with their weaker hand",
+      "words": [
+        {
+          "word": "with",
+          "start": 33.36,
+          "end": 33.6
+        },
+        {
+          "word": "their",
+          "start": 33.6,
+          "end": 33.74
+        },
+        {
+          "word": "weaker",
+          "start": 33.74,
+          "end": 34.02
+        },
+        {
+          "word": "hand",
+          "start": 34.02,
+          "end": 34.4
+        }
+      ],
+      "displayEnd": 34.4
+    },
+    {
+      "start": 34.4,
+      "end": 35.12,
+      "text": "for two weeks,",
+      "words": [
+        {
+          "word": "for",
+          "start": 34.4,
+          "end": 34.6
+        },
+        {
+          "word": "two",
+          "start": 34.6,
+          "end": 34.82
+        },
+        {
+          "word": "weeks,",
+          "start": 34.82,
+          "end": 35.12
+        }
+      ],
+      "displayEnd": 35.34
+    },
+    {
+      "start": 35.58,
+      "end": 36.82,
+      "text": "and afterwards they snapped",
+      "words": [
+        {
+          "word": "and",
+          "start": 35.58,
+          "end": 35.74
+        },
+        {
+          "word": "afterwards",
+          "start": 35.74,
+          "end": 36.2
+        },
+        {
+          "word": "they",
+          "start": 36.2,
+          "end": 36.48
+        },
+        {
+          "word": "snapped",
+          "start": 36.48,
+          "end": 36.82
+        }
+      ],
+      "displayEnd": 36.82
+    },
+    {
+      "start": 36.82,
+      "end": 38.1,
+      "text": "back less when provoked.",
+      "words": [
+        {
+          "word": "back",
+          "start": 36.82,
+          "end": 37.14
+        },
+        {
+          "word": "less",
+          "start": 37.14,
+          "end": 37.4
+        },
+        {
+          "word": "when",
+          "start": 37.4,
+          "end": 37.62
+        },
+        {
+          "word": "provoked.",
+          "start": 37.62,
+          "end": 38.1
+        }
+      ],
+      "displayEnd": 38.32
+    },
+    {
+      "start": 38.8,
+      "end": 39.14,
+      "text": "Number two,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 38.8,
+          "end": 38.8
+        },
+        {
+          "word": "two,",
+          "start": 38.8,
+          "end": 39.14
+        }
+      ],
+      "displayEnd": 39.36
+    },
+    {
+      "start": 39.42,
+      "end": 40.3,
+      "text": "finish your shower with",
+      "words": [
+        {
+          "word": "finish",
+          "start": 39.42,
+          "end": 39.48
+        },
+        {
+          "word": "your",
+          "start": 39.48,
+          "end": 39.74
+        },
+        {
+          "word": "shower",
+          "start": 39.74,
+          "end": 40.06
+        },
+        {
+          "word": "with",
+          "start": 40.06,
+          "end": 40.3
+        }
+      ],
+      "displayEnd": 40.3
+    },
+    {
+      "start": 40.3,
+      "end": 41.14,
+      "text": "30 seconds of",
+      "words": [
+        {
+          "word": "30",
+          "start": 40.3,
+          "end": 40.6
+        },
+        {
+          "word": "seconds",
+          "start": 40.6,
+          "end": 40.94
+        },
+        {
+          "word": "of",
+          "start": 40.94,
+          "end": 41.14
+        }
+      ],
+      "displayEnd": 41.14
+    },
+    {
+      "start": 41.14,
+      "end": 41.86,
+      "text": "cold water.",
+      "words": [
+        {
+          "word": "cold",
+          "start": 41.14,
+          "end": 41.44
+        },
+        {
+          "word": "water.",
+          "start": 41.44,
+          "end": 41.86
+        }
+      ],
+      "displayEnd": 42.08
+    },
+    {
+      "start": 42.48,
+      "end": 43.62,
+      "text": "That sudden cold triggers",
+      "words": [
+        {
+          "word": "That",
+          "start": 42.48,
+          "end": 42.58
+        },
+        {
+          "word": "sudden",
+          "start": 42.58,
+          "end": 42.9
+        },
+        {
+          "word": "cold",
+          "start": 42.9,
+          "end": 43.28
+        },
+        {
+          "word": "triggers",
+          "start": 43.28,
+          "end": 43.62
+        }
+      ],
+      "displayEnd": 43.62
+    },
+    {
+      "start": 43.62,
+      "end": 45.18,
+      "text": "a rush of noradrenaline,",
+      "words": [
+        {
+          "word": "a",
+          "start": 43.62,
+          "end": 43.92
+        },
+        {
+          "word": "rush",
+          "start": 43.92,
+          "end": 44.14
+        },
+        {
+          "word": "of",
+          "start": 44.14,
+          "end": 44.38
+        },
+        {
+          "word": "noradrenaline,",
+          "start": 44.38,
+          "end": 45.18
+        }
+      ],
+      "displayEnd": 45.4
+    },
+    {
+      "start": 45.54,
+      "end": 46.66,
+      "text": "the chemical that snaps",
+      "words": [
+        {
+          "word": "the",
+          "start": 45.54,
+          "end": 45.72
+        },
+        {
+          "word": "chemical",
+          "start": 45.72,
+          "end": 46.02
+        },
+        {
+          "word": "that",
+          "start": 46.02,
+          "end": 46.32
+        },
+        {
+          "word": "snaps",
+          "start": 46.32,
+          "end": 46.66
+        }
+      ],
+      "displayEnd": 46.66
+    },
+    {
+      "start": 46.66,
+      "end": 47.7,
+      "text": "you into alertness.",
+      "words": [
+        {
+          "word": "you",
+          "start": 46.66,
+          "end": 46.9
+        },
+        {
+          "word": "into",
+          "start": 46.9,
+          "end": 47.12
+        },
+        {
+          "word": "alertness.",
+          "start": 47.12,
+          "end": 47.7
+        }
+      ],
+      "displayEnd": 47.92
+    },
+    {
+      "start": 48.28,
+      "end": 49.16,
+      "text": "In a Dutch trial",
+      "words": [
+        {
+          "word": "In",
+          "start": 48.28,
+          "end": 48.4
+        },
+        {
+          "word": "a",
+          "start": 48.4,
+          "end": 48.56
+        },
+        {
+          "word": "Dutch",
+          "start": 48.56,
+          "end": 48.74
+        },
+        {
+          "word": "trial",
+          "start": 48.74,
+          "end": 49.16
+        }
+      ],
+      "displayEnd": 49.16
+    },
+    {
+      "start": 49.16,
+      "end": 50.78,
+      "text": "of over 3,000 people,",
+      "words": [
+        {
+          "word": "of",
+          "start": 49.16,
+          "end": 49.42
+        },
+        {
+          "word": "over",
+          "start": 49.42,
+          "end": 49.64
+        },
+        {
+          "word": "3,000",
+          "start": 49.64,
+          "end": 50.36
+        },
+        {
+          "word": "people,",
+          "start": 50.36,
+          "end": 50.78
+        }
+      ],
+      "displayEnd": 51.0
+    },
+    {
+      "start": 51.18,
+      "end": 52.22,
+      "text": "the cold shower group",
+      "words": [
+        {
+          "word": "the",
+          "start": 51.18,
+          "end": 51.28
+        },
+        {
+          "word": "cold",
+          "start": 51.28,
+          "end": 51.58
+        },
+        {
+          "word": "shower",
+          "start": 51.58,
+          "end": 51.86
+        },
+        {
+          "word": "group",
+          "start": 51.86,
+          "end": 52.22
+        }
+      ],
+      "displayEnd": 52.22
+    },
+    {
+      "start": 52.22,
+      "end": 53.02,
+      "text": "called in sick",
+      "words": [
+        {
+          "word": "called",
+          "start": 52.22,
+          "end": 52.56
+        },
+        {
+          "word": "in",
+          "start": 52.56,
+          "end": 52.74
+        },
+        {
+          "word": "sick",
+          "start": 52.74,
+          "end": 53.02
+        }
+      ],
+      "displayEnd": 53.02
+    },
+    {
+      "start": 53.02,
+      "end": 54.34,
+      "text": "29% less.",
+      "words": [
+        {
+          "word": "29%",
+          "start": 53.02,
+          "end": 53.98
+        },
+        {
+          "word": "less.",
+          "start": 53.98,
+          "end": 54.34
+        }
+      ],
+      "displayEnd": 54.56
+    },
+    {
+      "start": 54.94,
+      "end": 55.52,
+      "text": "Number three,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 54.94,
+          "end": 55.06
+        },
+        {
+          "word": "three,",
+          "start": 55.06,
+          "end": 55.52
+        }
+      ],
+      "displayEnd": 55.74
+    },
+    {
+      "start": 55.86,
+      "end": 56.6,
+      "text": "yawn on purpose.",
+      "words": [
+        {
+          "word": "yawn",
+          "start": 55.86,
+          "end": 56.0
+        },
+        {
+          "word": "on",
+          "start": 56.0,
+          "end": 56.22
+        },
+        {
+          "word": "purpose.",
+          "start": 56.22,
+          "end": 56.6
+        }
+      ],
+      "displayEnd": 56.82
+    },
+    {
+      "start": 57.26,
+      "end": 58.54,
+      "text": "One leading theory suggests",
+      "words": [
+        {
+          "word": "One",
+          "start": 57.26,
+          "end": 57.44
+        },
+        {
+          "word": "leading",
+          "start": 57.44,
+          "end": 57.7
+        },
+        {
+          "word": "theory",
+          "start": 57.7,
+          "end": 58.06
+        },
+        {
+          "word": "suggests",
+          "start": 58.06,
+          "end": 58.54
+        }
+      ],
+      "displayEnd": 58.54
+    },
+    {
+      "start": 58.54,
+      "end": 59.8,
+      "text": "a deep yawn pulls",
+      "words": [
+        {
+          "word": "a",
+          "start": 58.54,
+          "end": 58.86
+        },
+        {
+          "word": "deep",
+          "start": 58.86,
+          "end": 59.08
+        },
+        {
+          "word": "yawn",
+          "start": 59.08,
+          "end": 59.44
+        },
+        {
+          "word": "pulls",
+          "start": 59.44,
+          "end": 59.8
+        }
+      ],
+      "displayEnd": 59.8
+    },
+    {
+      "start": 59.8,
+      "end": 60.92,
+      "text": "in cool air and",
+      "words": [
+        {
+          "word": "in",
+          "start": 59.8,
+          "end": 60.04
+        },
+        {
+          "word": "cool",
+          "start": 60.04,
+          "end": 60.32
+        },
+        {
+          "word": "air",
+          "start": 60.32,
+          "end": 60.7
+        },
+        {
+          "word": "and",
+          "start": 60.7,
+          "end": 60.92
+        }
+      ],
+      "displayEnd": 60.92
+    },
+    {
+      "start": 60.92,
+      "end": 61.94,
+      "text": "fresh blood to cool",
+      "words": [
+        {
+          "word": "fresh",
+          "start": 60.92,
+          "end": 61.16
+        },
+        {
+          "word": "blood",
+          "start": 61.16,
+          "end": 61.48
+        },
+        {
+          "word": "to",
+          "start": 61.48,
+          "end": 61.72
+        },
+        {
+          "word": "cool",
+          "start": 61.72,
+          "end": 61.94
+        }
+      ],
+      "displayEnd": 61.94
+    },
+    {
+      "start": 61.94,
+      "end": 62.86,
+      "text": "the brain down and",
+      "words": [
+        {
+          "word": "the",
+          "start": 61.94,
+          "end": 62.12
+        },
+        {
+          "word": "brain",
+          "start": 62.12,
+          "end": 62.34
+        },
+        {
+          "word": "down",
+          "start": 62.34,
+          "end": 62.68
+        },
+        {
+          "word": "and",
+          "start": 62.68,
+          "end": 62.86
+        }
+      ],
+      "displayEnd": 62.86
+    },
+    {
+      "start": 62.86,
+      "end": 63.4,
+      "text": "wake it up.",
+      "words": [
+        {
+          "word": "wake",
+          "start": 62.86,
+          "end": 63.02
+        },
+        {
+          "word": "it",
+          "start": 63.02,
+          "end": 63.18
+        },
+        {
+          "word": "up.",
+          "start": 63.18,
+          "end": 63.4
+        }
+      ],
+      "displayEnd": 63.62
+    },
+    {
+      "start": 64.0,
+      "end": 65.08,
+      "text": "People really do yawn",
+      "words": [
+        {
+          "word": "People",
+          "start": 64.0,
+          "end": 64.22
+        },
+        {
+          "word": "really",
+          "start": 64.22,
+          "end": 64.52
+        },
+        {
+          "word": "do",
+          "start": 64.52,
+          "end": 64.76
+        },
+        {
+          "word": "yawn",
+          "start": 64.76,
+          "end": 65.08
+        }
+      ],
+      "displayEnd": 65.08
+    },
+    {
+      "start": 65.08,
+      "end": 65.84,
+      "text": "more in winter,",
+      "words": [
+        {
+          "word": "more",
+          "start": 65.08,
+          "end": 65.32
+        },
+        {
+          "word": "in",
+          "start": 65.32,
+          "end": 65.52
+        },
+        {
+          "word": "winter,",
+          "start": 65.52,
+          "end": 65.84
+        }
+      ],
+      "displayEnd": 66.06
+    },
+    {
+      "start": 66.28,
+      "end": 67.48,
+      "text": "though brain cooling itself",
+      "words": [
+        {
+          "word": "though",
+          "start": 66.28,
+          "end": 66.44
+        },
+        {
+          "word": "brain",
+          "start": 66.44,
+          "end": 66.76
+        },
+        {
+          "word": "cooling",
+          "start": 66.76,
+          "end": 67.1
+        },
+        {
+          "word": "itself",
+          "start": 67.1,
+          "end": 67.48
+        }
+      ],
+      "displayEnd": 67.48
+    },
+    {
+      "start": 67.48,
+      "end": 68.22,
+      "text": "is still just",
+      "words": [
+        {
+          "word": "is",
+          "start": 67.48,
+          "end": 67.72
+        },
+        {
+          "word": "still",
+          "start": 67.72,
+          "end": 67.96
+        },
+        {
+          "word": "just",
+          "start": 67.96,
+          "end": 68.22
+        }
+      ],
+      "displayEnd": 68.22
+    },
+    {
+      "start": 68.22,
+      "end": 68.76,
+      "text": "a theory.",
+      "words": [
+        {
+          "word": "a",
+          "start": 68.22,
+          "end": 68.36
+        },
+        {
+          "word": "theory.",
+          "start": 68.36,
+          "end": 68.76
+        }
+      ],
+      "displayEnd": 68.98
+    },
+    {
+      "start": 69.4,
+      "end": 69.82,
+      "text": "Number four,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 69.4,
+          "end": 69.4
+        },
+        {
+          "word": "four,",
+          "start": 69.4,
+          "end": 69.82
+        }
+      ],
+      "displayEnd": 70.04
+    },
+    {
+      "start": 70.22,
+      "end": 71.16,
+      "text": "use the exact same",
+      "words": [
+        {
+          "word": "use",
+          "start": 70.22,
+          "end": 70.3
+        },
+        {
+          "word": "the",
+          "start": 70.3,
+          "end": 70.46
+        },
+        {
+          "word": "exact",
+          "start": 70.46,
+          "end": 70.82
+        },
+        {
+          "word": "same",
+          "start": 70.82,
+          "end": 71.16
+        }
+      ],
+      "displayEnd": 71.16
+    },
+    {
+      "start": 71.16,
+      "end": 72.2,
+      "text": "scent every time you",
+      "words": [
+        {
+          "word": "scent",
+          "start": 71.16,
+          "end": 71.38
+        },
+        {
+          "word": "every",
+          "start": 71.38,
+          "end": 71.7
+        },
+        {
+          "word": "time",
+          "start": 71.7,
+          "end": 72.0
+        },
+        {
+          "word": "you",
+          "start": 72.0,
+          "end": 72.2
+        }
+      ],
+      "displayEnd": 72.2
+    },
+    {
+      "start": 72.2,
+      "end": 73.1,
+      "text": "sit down to work.",
+      "words": [
+        {
+          "word": "sit",
+          "start": 72.2,
+          "end": 72.4
+        },
+        {
+          "word": "down",
+          "start": 72.4,
+          "end": 72.64
+        },
+        {
+          "word": "to",
+          "start": 72.64,
+          "end": 72.82
+        },
+        {
+          "word": "work.",
+          "start": 72.82,
+          "end": 73.1
+        }
+      ],
+      "displayEnd": 73.32
+    },
+    {
+      "start": 73.96,
+      "end": 74.68,
+      "text": "Smell is the only",
+      "words": [
+        {
+          "word": "Smell",
+          "start": 73.96,
+          "end": 74.06
+        },
+        {
+          "word": "is",
+          "start": 74.06,
+          "end": 74.22
+        },
+        {
+          "word": "the",
+          "start": 74.22,
+          "end": 74.38
+        },
+        {
+          "word": "only",
+          "start": 74.38,
+          "end": 74.68
+        }
+      ],
+      "displayEnd": 74.68
+    },
+    {
+      "start": 74.68,
+      "end": 76.02,
+      "text": "sense wired straight into",
+      "words": [
+        {
+          "word": "sense",
+          "start": 74.68,
+          "end": 74.98
+        },
+        {
+          "word": "wired",
+          "start": 74.98,
+          "end": 75.36
+        },
+        {
+          "word": "straight",
+          "start": 75.36,
+          "end": 75.82
+        },
+        {
+          "word": "into",
+          "start": 75.82,
+          "end": 76.02
+        }
+      ],
+      "displayEnd": 76.02
+    },
+    {
+      "start": 76.02,
+      "end": 76.9,
+      "text": "your memory center,",
+      "words": [
+        {
+          "word": "your",
+          "start": 76.02,
+          "end": 76.22
+        },
+        {
+          "word": "memory",
+          "start": 76.22,
+          "end": 76.48
+        },
+        {
+          "word": "center,",
+          "start": 76.48,
+          "end": 76.9
+        }
+      ],
+      "displayEnd": 77.12
+    },
+    {
+      "start": 77.24,
+      "end": 78.28,
+      "text": "so your brain links",
+      "words": [
+        {
+          "word": "so",
+          "start": 77.24,
+          "end": 77.5
+        },
+        {
+          "word": "your",
+          "start": 77.5,
+          "end": 77.66
+        },
+        {
+          "word": "brain",
+          "start": 77.66,
+          "end": 78.0
+        },
+        {
+          "word": "links",
+          "start": 78.0,
+          "end": 78.28
+        }
+      ],
+      "displayEnd": 78.28
+    },
+    {
+      "start": 78.28,
+      "end": 79.28,
+      "text": "that scent to focus.",
+      "words": [
+        {
+          "word": "that",
+          "start": 78.28,
+          "end": 78.54
+        },
+        {
+          "word": "scent",
+          "start": 78.54,
+          "end": 78.76
+        },
+        {
+          "word": "to",
+          "start": 78.76,
+          "end": 78.98
+        },
+        {
+          "word": "focus.",
+          "start": 78.98,
+          "end": 79.28
+        }
+      ],
+      "displayEnd": 79.5
+    },
+    {
+      "start": 80.02,
+      "end": 80.74,
+      "text": "In one study,",
+      "words": [
+        {
+          "word": "In",
+          "start": 80.02,
+          "end": 80.14
+        },
+        {
+          "word": "one",
+          "start": 80.14,
+          "end": 80.36
+        },
+        {
+          "word": "study,",
+          "start": 80.36,
+          "end": 80.74
+        }
+      ],
+      "displayEnd": 80.96
+    },
+    {
+      "start": 81.36,
+      "end": 82.5,
+      "text": "smelling rose while learning",
+      "words": [
+        {
+          "word": "smelling",
+          "start": 81.36,
+          "end": 81.48
+        },
+        {
+          "word": "rose",
+          "start": 81.48,
+          "end": 81.92
+        },
+        {
+          "word": "while",
+          "start": 81.92,
+          "end": 82.2
+        },
+        {
+          "word": "learning",
+          "start": 82.2,
+          "end": 82.5
+        }
+      ],
+      "displayEnd": 82.5
+    },
+    {
+      "start": 82.5,
+      "end": 83.92,
+      "text": "helped people remember more",
+      "words": [
+        {
+          "word": "helped",
+          "start": 82.5,
+          "end": 82.8
+        },
+        {
+          "word": "people",
+          "start": 82.8,
+          "end": 83.2
+        },
+        {
+          "word": "remember",
+          "start": 83.2,
+          "end": 83.56
+        },
+        {
+          "word": "more",
+          "start": 83.56,
+          "end": 83.92
+        }
+      ],
+      "displayEnd": 83.92
+    },
+    {
+      "start": 83.92,
+      "end": 84.92,
+      "text": "when that same scent",
+      "words": [
+        {
+          "word": "when",
+          "start": 83.92,
+          "end": 84.12
+        },
+        {
+          "word": "that",
+          "start": 84.12,
+          "end": 84.3
+        },
+        {
+          "word": "same",
+          "start": 84.3,
+          "end": 84.62
+        },
+        {
+          "word": "scent",
+          "start": 84.62,
+          "end": 84.92
+        }
+      ],
+      "displayEnd": 84.92
+    },
+    {
+      "start": 84.92,
+      "end": 86.06,
+      "text": "returned during sleep.",
+      "words": [
+        {
+          "word": "returned",
+          "start": 84.92,
+          "end": 85.34
+        },
+        {
+          "word": "during",
+          "start": 85.34,
+          "end": 85.68
+        },
+        {
+          "word": "sleep.",
+          "start": 85.68,
+          "end": 86.06
+        }
+      ],
+      "displayEnd": 86.06
+    },
+    {
+      "start": 86.06,
+      "end": 87.24,
+      "text": "Number five,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 86.06,
+          "end": 86.74
+        },
+        {
+          "word": "five,",
+          "start": 86.74,
+          "end": 87.24
+        }
+      ],
+      "displayEnd": 87.5
+    },
+    {
+      "start": 87.5,
+      "end": 88.34,
+      "text": "sit for three minutes",
+      "words": [
+        {
+          "word": "sit",
+          "start": 87.5,
+          "end": 87.58
+        },
+        {
+          "word": "for",
+          "start": 87.58,
+          "end": 87.8
+        },
+        {
+          "word": "three",
+          "start": 87.8,
+          "end": 88.08
+        },
+        {
+          "word": "minutes",
+          "start": 88.08,
+          "end": 88.34
+        }
+      ],
+      "displayEnd": 88.34
+    },
+    {
+      "start": 88.34,
+      "end": 89.18,
+      "text": "without your phone.",
+      "words": [
+        {
+          "word": "without",
+          "start": 88.34,
+          "end": 88.64
+        },
+        {
+          "word": "your",
+          "start": 88.64,
+          "end": 88.84
+        },
+        {
+          "word": "phone.",
+          "start": 88.84,
+          "end": 89.18
+        }
+      ],
+      "displayEnd": 89.4
+    },
+    {
+      "start": 89.84,
+      "end": 90.64,
+      "text": "It trains your attention",
+      "words": [
+        {
+          "word": "It",
+          "start": 89.84,
+          "end": 89.86
+        },
+        {
+          "word": "trains",
+          "start": 89.86,
+          "end": 90.14
+        },
+        {
+          "word": "your",
+          "start": 90.14,
+          "end": 90.32
+        },
+        {
+          "word": "attention",
+          "start": 90.32,
+          "end": 90.64
+        }
+      ],
+      "displayEnd": 90.64
+    },
+    {
+      "start": 90.64,
+      "end": 91.48,
+      "text": "to stay put.",
+      "words": [
+        {
+          "word": "to",
+          "start": 90.64,
+          "end": 90.94
+        },
+        {
+          "word": "stay",
+          "start": 90.94,
+          "end": 91.18
+        },
+        {
+          "word": "put.",
+          "start": 91.18,
+          "end": 91.48
+        }
+      ],
+      "displayEnd": 91.7
+    },
+    {
+      "start": 92.2,
+      "end": 92.9,
+      "text": "Sounds simple,",
+      "words": [
+        {
+          "word": "Sounds",
+          "start": 92.2,
+          "end": 92.4
+        },
+        {
+          "word": "simple,",
+          "start": 92.4,
+          "end": 92.9
+        }
+      ],
+      "displayEnd": 93.14
+    },
+    {
+      "start": 93.14,
+      "end": 94.06,
+      "text": "yet in a University",
+      "words": [
+        {
+          "word": "yet",
+          "start": 93.14,
+          "end": 93.38
+        },
+        {
+          "word": "in",
+          "start": 93.38,
+          "end": 93.54
+        },
+        {
+          "word": "a",
+          "start": 93.54,
+          "end": 93.64
+        },
+        {
+          "word": "University",
+          "start": 93.64,
+          "end": 94.06
+        }
+      ],
+      "displayEnd": 94.06
+    },
+    {
+      "start": 94.06,
+      "end": 95.3,
+      "text": "of Virginia study,",
+      "words": [
+        {
+          "word": "of",
+          "start": 94.06,
+          "end": 94.42
+        },
+        {
+          "word": "Virginia",
+          "start": 94.42,
+          "end": 94.82
+        },
+        {
+          "word": "study,",
+          "start": 94.82,
+          "end": 95.3
+        }
+      ],
+      "displayEnd": 95.52
+    },
+    {
+      "start": 95.82,
+      "end": 96.64,
+      "text": "12 out of 18",
+      "words": [
+        {
+          "word": "12",
+          "start": 95.82,
+          "end": 95.98
+        },
+        {
+          "word": "out",
+          "start": 95.98,
+          "end": 96.16
+        },
+        {
+          "word": "of",
+          "start": 96.16,
+          "end": 96.3
+        },
+        {
+          "word": "18",
+          "start": 96.3,
+          "end": 96.64
+        }
+      ],
+      "displayEnd": 96.64
+    },
+    {
+      "start": 96.64,
+      "end": 97.66,
+      "text": "men chose to give",
+      "words": [
+        {
+          "word": "men",
+          "start": 96.64,
+          "end": 96.96
+        },
+        {
+          "word": "chose",
+          "start": 96.96,
+          "end": 97.26
+        },
+        {
+          "word": "to",
+          "start": 97.26,
+          "end": 97.52
+        },
+        {
+          "word": "give",
+          "start": 97.52,
+          "end": 97.66
+        }
+      ],
+      "displayEnd": 97.66
+    },
+    {
+      "start": 97.66,
+      "end": 99.22,
+      "text": "themselves an electric shock",
+      "words": [
+        {
+          "word": "themselves",
+          "start": 97.66,
+          "end": 98.08
+        },
+        {
+          "word": "an",
+          "start": 98.08,
+          "end": 98.32
+        },
+        {
+          "word": "electric",
+          "start": 98.32,
+          "end": 98.74
+        },
+        {
+          "word": "shock",
+          "start": 98.74,
+          "end": 99.22
+        }
+      ],
+      "displayEnd": 99.22
+    },
+    {
+      "start": 99.22,
+      "end": 100.42,
+      "text": "rather than sit alone",
+      "words": [
+        {
+          "word": "rather",
+          "start": 99.22,
+          "end": 99.62
+        },
+        {
+          "word": "than",
+          "start": 99.62,
+          "end": 99.92
+        },
+        {
+          "word": "sit",
+          "start": 99.92,
+          "end": 100.08
+        },
+        {
+          "word": "alone",
+          "start": 100.08,
+          "end": 100.42
+        }
+      ],
+      "displayEnd": 100.42
+    },
+    {
+      "start": 100.42,
+      "end": 101.46,
+      "text": "with their thoughts for",
+      "words": [
+        {
+          "word": "with",
+          "start": 100.42,
+          "end": 100.68
+        },
+        {
+          "word": "their",
+          "start": 100.68,
+          "end": 100.82
+        },
+        {
+          "word": "thoughts",
+          "start": 100.82,
+          "end": 101.18
+        },
+        {
+          "word": "for",
+          "start": 101.18,
+          "end": 101.46
+        }
+      ],
+      "displayEnd": 101.46
+    },
+    {
+      "start": 101.46,
+      "end": 102.2,
+      "text": "15 minutes.",
+      "words": [
+        {
+          "word": "15",
+          "start": 101.46,
+          "end": 101.78
+        },
+        {
+          "word": "minutes.",
+          "start": 101.78,
+          "end": 102.2
+        }
+      ],
+      "displayEnd": 102.42
+    },
+    {
+      "start": 102.94,
+      "end": 103.3,
+      "text": "Number six,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 102.94,
+          "end": 102.94
+        },
+        {
+          "word": "six,",
+          "start": 102.94,
+          "end": 103.3
+        }
+      ],
+      "displayEnd": 103.52
+    },
+    {
+      "start": 103.74,
+      "end": 105.0,
+      "text": "hold a 30-second plank",
+      "words": [
+        {
+          "word": "hold",
+          "start": 103.74,
+          "end": 103.88
+        },
+        {
+          "word": "a",
+          "start": 103.88,
+          "end": 104.06
+        },
+        {
+          "word": "30-second",
+          "start": 104.06,
+          "end": 104.7
+        },
+        {
+          "word": "plank",
+          "start": 104.7,
+          "end": 105.0
+        }
+      ],
+      "displayEnd": 105.0
+    },
+    {
+      "start": 105.0,
+      "end": 106.22,
+      "text": "before a hard task.",
+      "words": [
+        {
+          "word": "before",
+          "start": 105.0,
+          "end": 105.34
+        },
+        {
+          "word": "a",
+          "start": 105.34,
+          "end": 105.5
+        },
+        {
+          "word": "hard",
+          "start": 105.5,
+          "end": 105.76
+        },
+        {
+          "word": "task.",
+          "start": 105.76,
+          "end": 106.22
+        }
+      ],
+      "displayEnd": 106.44
+    },
+    {
+      "start": 106.68,
+      "end": 107.46,
+      "text": "It gets your heart",
+      "words": [
+        {
+          "word": "It",
+          "start": 106.68,
+          "end": 106.86
+        },
+        {
+          "word": "gets",
+          "start": 106.86,
+          "end": 107.04
+        },
+        {
+          "word": "your",
+          "start": 107.04,
+          "end": 107.22
+        },
+        {
+          "word": "heart",
+          "start": 107.22,
+          "end": 107.46
+        }
+      ],
+      "displayEnd": 107.46
+    },
+    {
+      "start": 107.46,
+      "end": 108.5,
+      "text": "pumping and wakes up",
+      "words": [
+        {
+          "word": "pumping",
+          "start": 107.46,
+          "end": 107.82
+        },
+        {
+          "word": "and",
+          "start": 107.82,
+          "end": 108.14
+        },
+        {
+          "word": "wakes",
+          "start": 108.14,
+          "end": 108.32
+        },
+        {
+          "word": "up",
+          "start": 108.32,
+          "end": 108.5
+        }
+      ],
+      "displayEnd": 108.5
+    },
+    {
+      "start": 108.5,
+      "end": 108.98,
+      "text": "your body.",
+      "words": [
+        {
+          "word": "your",
+          "start": 108.5,
+          "end": 108.66
+        },
+        {
+          "word": "body.",
+          "start": 108.66,
+          "end": 108.98
+        }
+      ],
+      "displayEnd": 109.2
+    },
+    {
+      "start": 109.88,
+      "end": 110.94,
+      "text": "Short 10-minute bursts of",
+      "words": [
+        {
+          "word": "Short",
+          "start": 109.88,
+          "end": 109.88
+        },
+        {
+          "word": "10-minute",
+          "start": 109.88,
+          "end": 110.38
+        },
+        {
+          "word": "bursts",
+          "start": 110.38,
+          "end": 110.74
+        },
+        {
+          "word": "of",
+          "start": 110.74,
+          "end": 110.94
+        }
+      ],
+      "displayEnd": 110.94
+    },
+    {
+      "start": 110.94,
+      "end": 112.42,
+      "text": "exercise are proven to",
+      "words": [
+        {
+          "word": "exercise",
+          "start": 110.94,
+          "end": 111.46
+        },
+        {
+          "word": "are",
+          "start": 111.46,
+          "end": 111.88
+        },
+        {
+          "word": "proven",
+          "start": 111.88,
+          "end": 112.18
+        },
+        {
+          "word": "to",
+          "start": 112.18,
+          "end": 112.42
+        }
+      ],
+      "displayEnd": 112.42
+    },
+    {
+      "start": 112.42,
+      "end": 113.22,
+      "text": "give focus a",
+      "words": [
+        {
+          "word": "give",
+          "start": 112.42,
+          "end": 112.58
+        },
+        {
+          "word": "focus",
+          "start": 112.58,
+          "end": 113.0
+        },
+        {
+          "word": "a",
+          "start": 113.0,
+          "end": 113.22
+        }
+      ],
+      "displayEnd": 113.22
+    },
+    {
+      "start": 113.22,
+      "end": 113.88,
+      "text": "small lift,",
+      "words": [
+        {
+          "word": "small",
+          "start": 113.22,
+          "end": 113.5
+        },
+        {
+          "word": "lift,",
+          "start": 113.5,
+          "end": 113.88
+        }
+      ],
+      "displayEnd": 113.88
+    },
+    {
+      "start": 113.88,
+      "end": 115.06,
+      "text": "though a plank that's",
+      "words": [
+        {
+          "word": "though",
+          "start": 113.88,
+          "end": 114.4
+        },
+        {
+          "word": "a",
+          "start": 114.4,
+          "end": 114.54
+        },
+        {
+          "word": "plank",
+          "start": 114.54,
+          "end": 114.72
+        },
+        {
+          "word": "that's",
+          "start": 114.72,
+          "end": 115.06
+        }
+      ],
+      "displayEnd": 115.06
+    },
+    {
+      "start": 115.06,
+      "end": 116.24,
+      "text": "short hasn't been tested",
+      "words": [
+        {
+          "word": "short",
+          "start": 115.06,
+          "end": 115.32
+        },
+        {
+          "word": "hasn't",
+          "start": 115.32,
+          "end": 115.7
+        },
+        {
+          "word": "been",
+          "start": 115.7,
+          "end": 115.88
+        },
+        {
+          "word": "tested",
+          "start": 115.88,
+          "end": 116.24
+        }
+      ],
+      "displayEnd": 116.24
+    },
+    {
+      "start": 116.24,
+      "end": 117.32,
+      "text": "directly yet.",
+      "words": [
+        {
+          "word": "directly",
+          "start": 116.24,
+          "end": 116.64
+        },
+        {
+          "word": "yet.",
+          "start": 116.64,
+          "end": 117.32
+        }
+      ],
+      "displayEnd": 117.54
+    },
+    {
+      "start": 117.78,
+      "end": 118.2,
+      "text": "Number seven,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 117.78,
+          "end": 117.78
+        },
+        {
+          "word": "seven,",
+          "start": 117.78,
+          "end": 118.2
+        }
+      ],
+      "displayEnd": 118.42
+    },
+    {
+      "start": 118.62,
+      "end": 119.66,
+      "text": "splash cold water on",
+      "words": [
+        {
+          "word": "splash",
+          "start": 118.62,
+          "end": 118.68
+        },
+        {
+          "word": "cold",
+          "start": 118.68,
+          "end": 119.14
+        },
+        {
+          "word": "water",
+          "start": 119.14,
+          "end": 119.48
+        },
+        {
+          "word": "on",
+          "start": 119.48,
+          "end": 119.66
+        }
+      ],
+      "displayEnd": 119.66
+    },
+    {
+      "start": 119.66,
+      "end": 120.12,
+      "text": "your face.",
+      "words": [
+        {
+          "word": "your",
+          "start": 119.66,
+          "end": 119.8
+        },
+        {
+          "word": "face.",
+          "start": 119.8,
+          "end": 120.12
+        }
+      ],
+      "displayEnd": 120.34
+    },
+    {
+      "start": 120.84,
+      "end": 121.96,
+      "text": "This instantly triggers your",
+      "words": [
+        {
+          "word": "This",
+          "start": 120.84,
+          "end": 120.84
+        },
+        {
+          "word": "instantly",
+          "start": 120.84,
+          "end": 121.32
+        },
+        {
+          "word": "triggers",
+          "start": 121.32,
+          "end": 121.76
+        },
+        {
+          "word": "your",
+          "start": 121.76,
+          "end": 121.96
+        }
+      ],
+      "displayEnd": 121.96
+    },
+    {
+      "start": 121.96,
+      "end": 122.8,
+      "text": "diving reflex,",
+      "words": [
+        {
+          "word": "diving",
+          "start": 121.96,
+          "end": 122.3
+        },
+        {
+          "word": "reflex,",
+          "start": 122.3,
+          "end": 122.8
+        }
+      ],
+      "displayEnd": 123.02
+    },
+    {
+      "start": 123.24,
+      "end": 124.1,
+      "text": "slowing your heart rate",
+      "words": [
+        {
+          "word": "slowing",
+          "start": 123.24,
+          "end": 123.32
+        },
+        {
+          "word": "your",
+          "start": 123.32,
+          "end": 123.6
+        },
+        {
+          "word": "heart",
+          "start": 123.6,
+          "end": 123.84
+        },
+        {
+          "word": "rate",
+          "start": 123.84,
+          "end": 124.1
+        }
+      ],
+      "displayEnd": 124.1
+    },
+    {
+      "start": 124.1,
+      "end": 124.84,
+      "text": "within seconds.",
+      "words": [
+        {
+          "word": "within",
+          "start": 124.1,
+          "end": 124.36
+        },
+        {
+          "word": "seconds.",
+          "start": 124.36,
+          "end": 124.84
+        }
+      ],
+      "displayEnd": 125.06
+    },
+    {
+      "start": 125.32,
+      "end": 125.9,
+      "text": "That one is",
+      "words": [
+        {
+          "word": "That",
+          "start": 125.32,
+          "end": 125.5
+        },
+        {
+          "word": "one",
+          "start": 125.5,
+          "end": 125.72
+        },
+        {
+          "word": "is",
+          "start": 125.72,
+          "end": 125.9
+        }
+      ],
+      "displayEnd": 125.9
+    },
+    {
+      "start": 125.9,
+      "end": 126.64,
+      "text": "rock solid.",
+      "words": [
+        {
+          "word": "rock",
+          "start": 125.9,
+          "end": 126.2
+        },
+        {
+          "word": "solid.",
+          "start": 126.2,
+          "end": 126.64
+        }
+      ],
+      "displayEnd": 126.86
+    },
+    {
+      "start": 127.46,
+      "end": 127.7,
+      "text": "Number eight,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 127.46,
+          "end": 127.46
+        },
+        {
+          "word": "eight,",
+          "start": 127.46,
+          "end": 127.7
+        }
+      ],
+      "displayEnd": 127.9
+    },
+    {
+      "start": 127.9,
+      "end": 128.74,
+      "text": "say what you're grateful",
+      "words": [
+        {
+          "word": "say",
+          "start": 127.9,
+          "end": 128.0
+        },
+        {
+          "word": "what",
+          "start": 128.0,
+          "end": 128.16
+        },
+        {
+          "word": "you're",
+          "start": 128.16,
+          "end": 128.46
+        },
+        {
+          "word": "grateful",
+          "start": 128.46,
+          "end": 128.74
+        }
+      ],
+      "displayEnd": 128.74
+    },
+    {
+      "start": 128.74,
+      "end": 129.72,
+      "text": "for out loud in",
+      "words": [
+        {
+          "word": "for",
+          "start": 128.74,
+          "end": 129.0
+        },
+        {
+          "word": "out",
+          "start": 129.0,
+          "end": 129.24
+        },
+        {
+          "word": "loud",
+          "start": 129.24,
+          "end": 129.52
+        },
+        {
+          "word": "in",
+          "start": 129.52,
+          "end": 129.72
+        }
+      ],
+      "displayEnd": 129.72
+    },
+    {
+      "start": 129.72,
+      "end": 130.1,
+      "text": "the mirror.",
+      "words": [
+        {
+          "word": "the",
+          "start": 129.72,
+          "end": 129.82
+        },
+        {
+          "word": "mirror.",
+          "start": 129.82,
+          "end": 130.1
+        }
+      ],
+      "displayEnd": 130.32
+    },
+    {
+      "start": 130.66,
+      "end": 132.1,
+      "text": "Across 27 studies,",
+      "words": [
+        {
+          "word": "Across",
+          "start": 130.66,
+          "end": 130.94
+        },
+        {
+          "word": "27",
+          "start": 130.94,
+          "end": 131.5
+        },
+        {
+          "word": "studies,",
+          "start": 131.5,
+          "end": 132.1
+        }
+      ],
+      "displayEnd": 132.32
+    },
+    {
+      "start": 132.54,
+      "end": 134.18,
+      "text": "practicing gratitude gave mood",
+      "words": [
+        {
+          "word": "practicing",
+          "start": 132.54,
+          "end": 132.9
+        },
+        {
+          "word": "gratitude",
+          "start": 132.9,
+          "end": 133.48
+        },
+        {
+          "word": "gave",
+          "start": 133.48,
+          "end": 133.88
+        },
+        {
+          "word": "mood",
+          "start": 133.88,
+          "end": 134.18
+        }
+      ],
+      "displayEnd": 134.18
+    },
+    {
+      "start": 134.18,
+      "end": 134.8,
+      "text": "a real,",
+      "words": [
+        {
+          "word": "a",
+          "start": 134.18,
+          "end": 134.38
+        },
+        {
+          "word": "real,",
+          "start": 134.38,
+          "end": 134.8
+        }
+      ],
+      "displayEnd": 134.98
+    },
+    {
+      "start": 134.98,
+      "end": 135.82,
+      "text": "measurable lift.",
+      "words": [
+        {
+          "word": "measurable",
+          "start": 134.98,
+          "end": 135.38
+        },
+        {
+          "word": "lift.",
+          "start": 135.38,
+          "end": 135.82
+        }
+      ],
+      "displayEnd": 136.04
+    },
+    {
+      "start": 136.42,
+      "end": 137.44,
+      "text": "The mirror part hasn't",
+      "words": [
+        {
+          "word": "The",
+          "start": 136.42,
+          "end": 136.56
+        },
+        {
+          "word": "mirror",
+          "start": 136.56,
+          "end": 136.8
+        },
+        {
+          "word": "part",
+          "start": 136.8,
+          "end": 137.1
+        },
+        {
+          "word": "hasn't",
+          "start": 137.1,
+          "end": 137.44
+        }
+      ],
+      "displayEnd": 137.44
+    },
+    {
+      "start": 137.44,
+      "end": 138.2,
+      "text": "been tested in",
+      "words": [
+        {
+          "word": "been",
+          "start": 137.44,
+          "end": 137.62
+        },
+        {
+          "word": "tested",
+          "start": 137.62,
+          "end": 137.98
+        },
+        {
+          "word": "in",
+          "start": 137.98,
+          "end": 138.2
+        }
+      ],
+      "displayEnd": 138.2
+    },
+    {
+      "start": 138.2,
+      "end": 138.64,
+      "text": "a lab,",
+      "words": [
+        {
+          "word": "a",
+          "start": 138.2,
+          "end": 138.36
+        },
+        {
+          "word": "lab,",
+          "start": 138.36,
+          "end": 138.64
+        }
+      ],
+      "displayEnd": 138.86
+    },
+    {
+      "start": 138.94,
+      "end": 140.08,
+      "text": "but looking yourself in",
+      "words": [
+        {
+          "word": "but",
+          "start": 138.94,
+          "end": 139.18
+        },
+        {
+          "word": "looking",
+          "start": 139.18,
+          "end": 139.44
+        },
+        {
+          "word": "yourself",
+          "start": 139.44,
+          "end": 139.84
+        },
+        {
+          "word": "in",
+          "start": 139.84,
+          "end": 140.08
+        }
+      ],
+      "displayEnd": 140.08
+    },
+    {
+      "start": 140.08,
+      "end": 143.34,
+      "text": "the eye makes it",
+      "words": [
+        {
+          "word": "the",
+          "start": 140.08,
+          "end": 140.2
+        },
+        {
+          "word": "eye",
+          "start": 140.2,
+          "end": 140.5
+        },
+        {
+          "word": "makes",
+          "start": 140.5,
+          "end": 140.74
+        },
+        {
+          "word": "it",
+          "start": 140.74,
+          "end": 143.34
+        }
+      ],
+      "displayEnd": 143.34
+    },
+    {
+      "start": 143.34,
+      "end": 143.76,
+      "text": "much easier to rewire",
+      "words": [
+        {
+          "word": "much",
+          "start": 143.34,
+          "end": 143.34
+        },
+        {
+          "word": "easier",
+          "start": 143.34,
+          "end": 143.38
+        },
+        {
+          "word": "to",
+          "start": 143.38,
+          "end": 143.38
+        },
+        {
+          "word": "rewire",
+          "start": 143.38,
+          "end": 143.76
+        }
+      ],
+      "displayEnd": 143.76
+    },
+    {
+      "start": 143.76,
+      "end": 144.84,
+      "text": "your brain overnight.",
+      "words": [
+        {
+          "word": "your",
+          "start": 143.76,
+          "end": 143.96
+        },
+        {
+          "word": "brain",
+          "start": 143.96,
+          "end": 144.32
+        },
+        {
+          "word": "overnight.",
+          "start": 144.32,
+          "end": 144.84
+        }
+      ],
+      "displayEnd": 145.06
+    },
+    {
+      "start": 145.5,
+      "end": 146.64,
+      "text": "Repeating them daily is",
+      "words": [
+        {
+          "word": "Repeating",
+          "start": 145.5,
+          "end": 145.84
+        },
+        {
+          "word": "them",
+          "start": 145.84,
+          "end": 146.02
+        },
+        {
+          "word": "daily",
+          "start": 146.02,
+          "end": 146.34
+        },
+        {
+          "word": "is",
+          "start": 146.34,
+          "end": 146.64
+        }
+      ],
+      "displayEnd": 146.64
+    },
+    {
+      "start": 146.64,
+      "end": 147.16,
+      "text": "what does.",
+      "words": [
+        {
+          "word": "what",
+          "start": 146.64,
+          "end": 146.82
+        },
+        {
+          "word": "does.",
+          "start": 146.82,
+          "end": 147.16
+        }
+      ],
+      "displayEnd": 147.38
+    },
+    {
+      "start": 147.84,
+      "end": 148.42,
+      "text": "You don't have to",
+      "words": [
+        {
+          "word": "You",
+          "start": 147.84,
+          "end": 147.94
+        },
+        {
+          "word": "don't",
+          "start": 147.94,
+          "end": 148.12
+        },
+        {
+          "word": "have",
+          "start": 148.12,
+          "end": 148.28
+        },
+        {
+          "word": "to",
+          "start": 148.28,
+          "end": 148.42
+        }
+      ],
+      "displayEnd": 148.42
+    },
+    {
+      "start": 148.42,
+      "end": 149.7,
+      "text": "overhaul your whole life",
+      "words": [
+        {
+          "word": "overhaul",
+          "start": 148.42,
+          "end": 148.9
+        },
+        {
+          "word": "your",
+          "start": 148.9,
+          "end": 149.14
+        },
+        {
+          "word": "whole",
+          "start": 149.14,
+          "end": 149.44
+        },
+        {
+          "word": "life",
+          "start": 149.44,
+          "end": 149.7
+        }
+      ],
+      "displayEnd": 149.7
+    },
+    {
+      "start": 149.7,
+      "end": 150.72,
+      "text": "to change your brain,",
+      "words": [
+        {
+          "word": "to",
+          "start": 149.7,
+          "end": 149.88
+        },
+        {
+          "word": "change",
+          "start": 149.88,
+          "end": 150.16
+        },
+        {
+          "word": "your",
+          "start": 150.16,
+          "end": 150.38
+        },
+        {
+          "word": "brain,",
+          "start": 150.38,
+          "end": 150.72
+        }
+      ],
+      "displayEnd": 150.94
+    },
+    {
+      "start": 151.14,
+      "end": 152.2,
+      "text": "just repeat the small",
+      "words": [
+        {
+          "word": "just",
+          "start": 151.14,
+          "end": 151.32
+        },
+        {
+          "word": "repeat",
+          "start": 151.32,
+          "end": 151.7
+        },
+        {
+          "word": "the",
+          "start": 151.7,
+          "end": 151.92
+        },
+        {
+          "word": "small",
+          "start": 151.92,
+          "end": 152.2
+        }
+      ],
+      "displayEnd": 152.2
+    },
+    {
+      "start": 152.2,
+      "end": 153.24,
+      "text": "things consistently.",
+      "words": [
+        {
+          "word": "things",
+          "start": 152.2,
+          "end": 152.62
+        },
+        {
+          "word": "consistently.",
+          "start": 152.62,
+          "end": 153.24
+        }
+      ],
+      "displayEnd": 153.46
+    },
+    {
+      "start": 154.04,
+      "end": 154.86,
+      "text": "Send this to someone",
+      "words": [
+        {
+          "word": "Send",
+          "start": 154.04,
+          "end": 154.14
+        },
+        {
+          "word": "this",
+          "start": 154.14,
+          "end": 154.36
+        },
+        {
+          "word": "to",
+          "start": 154.36,
+          "end": 154.54
+        },
+        {
+          "word": "someone",
+          "start": 154.54,
+          "end": 154.86
+        }
+      ],
+      "displayEnd": 154.86
+    },
+    {
+      "start": 154.86,
+      "end": 155.92,
+      "text": "who thinks they're too",
+      "words": [
+        {
+          "word": "who",
+          "start": 154.86,
+          "end": 155.22
+        },
+        {
+          "word": "thinks",
+          "start": 155.22,
+          "end": 155.46
+        },
+        {
+          "word": "they're",
+          "start": 155.46,
+          "end": 155.78
+        },
+        {
+          "word": "too",
+          "start": 155.78,
+          "end": 155.92
+        }
+      ],
+      "displayEnd": 155.92
+    },
+    {
+      "start": 155.92,
+      "end": 156.76,
+      "text": "old to change.",
+      "words": [
+        {
+          "word": "old",
+          "start": 155.92,
+          "end": 156.2
+        },
+        {
+          "word": "to",
+          "start": 156.2,
+          "end": 156.4
+        },
+        {
+          "word": "change.",
+          "start": 156.4,
+          "end": 156.76
+        }
+      ],
+      "displayEnd": 157.18
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.58,
+      "text": "Here are eight science-backed habits that physically rewire your brain,",
+      "words": [
+        {
+          "word": "Here",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "are",
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "word": "eight",
+          "start": 0.46,
+          "end": 0.66
+        },
+        {
+          "word": "science-backed",
+          "start": 0.66,
+          "end": 1.48
+        },
+        {
+          "word": "habits",
+          "start": 1.48,
+          "end": 1.9
+        },
+        {
+          "word": "that",
+          "start": 1.9,
+          "end": 2.16
+        },
+        {
+          "word": "physically",
+          "start": 2.16,
+          "end": 2.5
+        },
+        {
+          "word": "rewire",
+          "start": 2.5,
+          "end": 3.04
+        },
+        {
+          "word": "your",
+          "start": 3.04,
+          "end": 3.24
+        },
+        {
+          "word": "brain,",
+          "start": 3.24,
+          "end": 3.58
+        }
+      ]
+    },
+    {
+      "start": 3.96,
+      "end": 8.84,
+      "text": "and most of them take less than a minute. Your brain reshapes itself around whatever you repeat,",
+      "words": [
+        {
+          "word": "and",
+          "start": 3.96,
+          "end": 4.16
+        },
+        {
+          "word": "most",
+          "start": 4.16,
+          "end": 4.38
+        },
+        {
+          "word": "of",
+          "start": 4.38,
+          "end": 4.56
+        },
+        {
+          "word": "them",
+          "start": 4.56,
+          "end": 4.7
+        },
+        {
+          "word": "take",
+          "start": 4.7,
+          "end": 4.94
+        },
+        {
+          "word": "less",
+          "start": 4.94,
+          "end": 5.22
+        },
+        {
+          "word": "than",
+          "start": 5.22,
+          "end": 5.44
+        },
+        {
+          "word": "a",
+          "start": 5.44,
+          "end": 5.54
+        },
+        {
+          "word": "minute.",
+          "start": 5.54,
+          "end": 5.7
+        },
+        {
+          "word": "Your",
+          "start": 6.2,
+          "end": 6.28
+        },
+        {
+          "word": "brain",
+          "start": 6.28,
+          "end": 6.58
+        },
+        {
+          "word": "reshapes",
+          "start": 6.58,
+          "end": 7.12
+        },
+        {
+          "word": "itself",
+          "start": 7.12,
+          "end": 7.46
+        },
+        {
+          "word": "around",
+          "start": 7.46,
+          "end": 7.8
+        },
+        {
+          "word": "whatever",
+          "start": 7.8,
+          "end": 8.18
+        },
+        {
+          "word": "you",
+          "start": 8.18,
+          "end": 8.4
+        },
+        {
+          "word": "repeat,",
+          "start": 8.4,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "start": 9.12,
+      "end": 13.8,
+      "text": "a process called neuroplasticity. When adults practiced juggling for three months,",
+      "words": [
+        {
+          "word": "a",
+          "start": 9.12,
+          "end": 9.24
+        },
+        {
+          "word": "process",
+          "start": 9.24,
+          "end": 9.66
+        },
+        {
+          "word": "called",
+          "start": 9.66,
+          "end": 10.06
+        },
+        {
+          "word": "neuroplasticity.",
+          "start": 10.06,
+          "end": 11.08
+        },
+        {
+          "word": "When",
+          "start": 11.66,
+          "end": 11.76
+        },
+        {
+          "word": "adults",
+          "start": 11.76,
+          "end": 12.1
+        },
+        {
+          "word": "practiced",
+          "start": 12.1,
+          "end": 12.58
+        },
+        {
+          "word": "juggling",
+          "start": 12.58,
+          "end": 13.0
+        },
+        {
+          "word": "for",
+          "start": 13.0,
+          "end": 13.26
+        },
+        {
+          "word": "three",
+          "start": 13.26,
+          "end": 13.5
+        },
+        {
+          "word": "months,",
+          "start": 13.5,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "start": 14.24,
+      "end": 18.8,
+      "text": "brain scans showed the area that tracks movement actually grew. When they stopped,",
+      "words": [
+        {
+          "word": "brain",
+          "start": 14.24,
+          "end": 14.42
+        },
+        {
+          "word": "scans",
+          "start": 14.42,
+          "end": 14.9
+        },
+        {
+          "word": "showed",
+          "start": 14.9,
+          "end": 15.24
+        },
+        {
+          "word": "the",
+          "start": 15.24,
+          "end": 15.42
+        },
+        {
+          "word": "area",
+          "start": 15.42,
+          "end": 15.74
+        },
+        {
+          "word": "that",
+          "start": 15.74,
+          "end": 15.96
+        },
+        {
+          "word": "tracks",
+          "start": 15.96,
+          "end": 16.24
+        },
+        {
+          "word": "movement",
+          "start": 16.24,
+          "end": 16.66
+        },
+        {
+          "word": "actually",
+          "start": 16.66,
+          "end": 17.18
+        },
+        {
+          "word": "grew.",
+          "start": 17.18,
+          "end": 17.54
+        },
+        {
+          "word": "When",
+          "start": 18.06,
+          "end": 18.22
+        },
+        {
+          "word": "they",
+          "start": 18.22,
+          "end": 18.36
+        },
+        {
+          "word": "stopped,",
+          "start": 18.36,
+          "end": 18.8
+        }
+      ]
+    },
+    {
+      "start": 19.2,
+      "end": 23.68,
+      "text": "it shrank right back. Number one, brush your teeth with your non-dominant hand.",
+      "words": [
+        {
+          "word": "it",
+          "start": 19.2,
+          "end": 19.32
+        },
+        {
+          "word": "shrank",
+          "start": 19.32,
+          "end": 19.62
+        },
+        {
+          "word": "right",
+          "start": 19.62,
+          "end": 19.9
+        },
+        {
+          "word": "back.",
+          "start": 19.9,
+          "end": 20.32
+        },
+        {
+          "word": "Number",
+          "start": 20.94,
+          "end": 21.0
+        },
+        {
+          "word": "one,",
+          "start": 21.0,
+          "end": 21.38
+        },
+        {
+          "word": "brush",
+          "start": 21.62,
+          "end": 21.78
+        },
+        {
+          "word": "your",
+          "start": 21.78,
+          "end": 21.98
+        },
+        {
+          "word": "teeth",
+          "start": 21.98,
+          "end": 22.22
+        },
+        {
+          "word": "with",
+          "start": 22.22,
+          "end": 22.46
+        },
+        {
+          "word": "your",
+          "start": 22.46,
+          "end": 22.64
+        },
+        {
+          "word": "non-dominant",
+          "start": 22.64,
+          "end": 23.3
+        },
+        {
+          "word": "hand.",
+          "start": 23.3,
+          "end": 23.68
+        }
+      ]
+    },
+    {
+      "start": 24.36,
+      "end": 29.12,
+      "text": "Your brain can't run on autopilot, so it's forced to focus on every single stroke.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 24.36,
+          "end": 24.48
+        },
+        {
+          "word": "brain",
+          "start": 24.48,
+          "end": 24.8
+        },
+        {
+          "word": "can't",
+          "start": 24.8,
+          "end": 25.28
+        },
+        {
+          "word": "run",
+          "start": 25.28,
+          "end": 25.44
+        },
+        {
+          "word": "on",
+          "start": 25.44,
+          "end": 25.66
+        },
+        {
+          "word": "autopilot,",
+          "start": 25.66,
+          "end": 26.36
+        },
+        {
+          "word": "so",
+          "start": 26.54,
+          "end": 26.82
+        },
+        {
+          "word": "it's",
+          "start": 26.82,
+          "end": 27.0
+        },
+        {
+          "word": "forced",
+          "start": 27.0,
+          "end": 27.2
+        },
+        {
+          "word": "to",
+          "start": 27.2,
+          "end": 27.46
+        },
+        {
+          "word": "focus",
+          "start": 27.46,
+          "end": 27.76
+        },
+        {
+          "word": "on",
+          "start": 27.76,
+          "end": 28.02
+        },
+        {
+          "word": "every",
+          "start": 28.02,
+          "end": 28.34
+        },
+        {
+          "word": "single",
+          "start": 28.34,
+          "end": 28.66
+        },
+        {
+          "word": "stroke.",
+          "start": 28.66,
+          "end": 29.12
+        }
+      ]
+    },
+    {
+      "start": 29.68,
+      "end": 35.12,
+      "text": "In one study, people with a short temper did everyday tasks with their weaker hand for two weeks,",
+      "words": [
+        {
+          "word": "In",
+          "start": 29.6,
+          "end": 29.9
+        },
+        {
+          "word": "one",
+          "start": 29.9,
+          "end": 30.12
+        },
+        {
+          "word": "study,",
+          "start": 30.12,
+          "end": 30.5
+        },
+        {
+          "word": "people",
+          "start": 30.96,
+          "end": 31.12
+        },
+        {
+          "word": "with",
+          "start": 31.12,
+          "end": 31.34
+        },
+        {
+          "word": "a",
+          "start": 31.34,
+          "end": 31.46
+        },
+        {
+          "word": "short",
+          "start": 31.46,
+          "end": 31.72
+        },
+        {
+          "word": "temper",
+          "start": 31.72,
+          "end": 32.12
+        },
+        {
+          "word": "did",
+          "start": 32.12,
+          "end": 32.38
+        },
+        {
+          "word": "everyday",
+          "start": 32.38,
+          "end": 32.78
+        },
+        {
+          "word": "tasks",
+          "start": 32.78,
+          "end": 33.36
+        },
+        {
+          "word": "with",
+          "start": 33.36,
+          "end": 33.6
+        },
+        {
+          "word": "their",
+          "start": 33.6,
+          "end": 33.74
+        },
+        {
+          "word": "weaker",
+          "start": 33.74,
+          "end": 34.02
+        },
+        {
+          "word": "hand",
+          "start": 34.02,
+          "end": 34.4
+        },
+        {
+          "word": "for",
+          "start": 34.4,
+          "end": 34.6
+        },
+        {
+          "word": "two",
+          "start": 34.6,
+          "end": 34.82
+        },
+        {
+          "word": "weeks,",
+          "start": 34.82,
+          "end": 35.12
+        }
+      ]
+    },
+    {
+      "start": 35.58,
+      "end": 40.3,
+      "text": "and afterwards they snapped back less when provoked. Number two, finish your shower with",
+      "words": [
+        {
+          "word": "and",
+          "start": 35.58,
+          "end": 35.74
+        },
+        {
+          "word": "afterwards",
+          "start": 35.74,
+          "end": 36.2
+        },
+        {
+          "word": "they",
+          "start": 36.2,
+          "end": 36.48
+        },
+        {
+          "word": "snapped",
+          "start": 36.48,
+          "end": 36.82
+        },
+        {
+          "word": "back",
+          "start": 36.82,
+          "end": 37.14
+        },
+        {
+          "word": "less",
+          "start": 37.14,
+          "end": 37.4
+        },
+        {
+          "word": "when",
+          "start": 37.4,
+          "end": 37.62
+        },
+        {
+          "word": "provoked.",
+          "start": 37.62,
+          "end": 38.1
+        },
+        {
+          "word": "Number",
+          "start": 38.8,
+          "end": 38.8
+        },
+        {
+          "word": "two,",
+          "start": 38.8,
+          "end": 39.14
+        },
+        {
+          "word": "finish",
+          "start": 39.42,
+          "end": 39.48
+        },
+        {
+          "word": "your",
+          "start": 39.48,
+          "end": 39.74
+        },
+        {
+          "word": "shower",
+          "start": 39.74,
+          "end": 40.06
+        },
+        {
+          "word": "with",
+          "start": 40.06,
+          "end": 40.3
+        }
+      ]
+    },
+    {
+      "start": 40.3,
+      "end": 45.18,
+      "text": "30 seconds of cold water. That sudden cold triggers a rush of noradrenaline,",
+      "words": [
+        {
+          "word": "30",
+          "start": 40.3,
+          "end": 40.6
+        },
+        {
+          "word": "seconds",
+          "start": 40.6,
+          "end": 40.94
+        },
+        {
+          "word": "of",
+          "start": 40.94,
+          "end": 41.14
+        },
+        {
+          "word": "cold",
+          "start": 41.14,
+          "end": 41.44
+        },
+        {
+          "word": "water.",
+          "start": 41.44,
+          "end": 41.86
+        },
+        {
+          "word": "That",
+          "start": 42.48,
+          "end": 42.58
+        },
+        {
+          "word": "sudden",
+          "start": 42.58,
+          "end": 42.9
+        },
+        {
+          "word": "cold",
+          "start": 42.9,
+          "end": 43.28
+        },
+        {
+          "word": "triggers",
+          "start": 43.28,
+          "end": 43.62
+        },
+        {
+          "word": "a",
+          "start": 43.62,
+          "end": 43.92
+        },
+        {
+          "word": "rush",
+          "start": 43.92,
+          "end": 44.14
+        },
+        {
+          "word": "of",
+          "start": 44.14,
+          "end": 44.38
+        },
+        {
+          "word": "noradrenaline,",
+          "start": 44.38,
+          "end": 45.18
+        }
+      ]
+    },
+    {
+      "start": 45.54,
+      "end": 50.78,
+      "text": "the chemical that snaps you into alertness. In a Dutch trial of over 3,000 people,",
+      "words": [
+        {
+          "word": "the",
+          "start": 45.54,
+          "end": 45.72
+        },
+        {
+          "word": "chemical",
+          "start": 45.72,
+          "end": 46.02
+        },
+        {
+          "word": "that",
+          "start": 46.02,
+          "end": 46.32
+        },
+        {
+          "word": "snaps",
+          "start": 46.32,
+          "end": 46.66
+        },
+        {
+          "word": "you",
+          "start": 46.66,
+          "end": 46.9
+        },
+        {
+          "word": "into",
+          "start": 46.9,
+          "end": 47.12
+        },
+        {
+          "word": "alertness.",
+          "start": 47.12,
+          "end": 47.7
+        },
+        {
+          "word": "In",
+          "start": 48.28,
+          "end": 48.4
+        },
+        {
+          "word": "a",
+          "start": 48.4,
+          "end": 48.56
+        },
+        {
+          "word": "Dutch",
+          "start": 48.56,
+          "end": 48.74
+        },
+        {
+          "word": "trial",
+          "start": 48.74,
+          "end": 49.16
+        },
+        {
+          "word": "of",
+          "start": 49.16,
+          "end": 49.42
+        },
+        {
+          "word": "over",
+          "start": 49.42,
+          "end": 49.64
+        },
+        {
+          "word": "3,000",
+          "start": 49.64,
+          "end": 50.36
+        },
+        {
+          "word": "people,",
+          "start": 50.36,
+          "end": 50.78
+        }
+      ]
+    },
+    {
+      "start": 51.18,
+      "end": 58.06,
+      "text": "the cold shower group called in sick 29% less. Number three, yawn on purpose. One leading theory",
+      "words": [
+        {
+          "word": "the",
+          "start": 51.18,
+          "end": 51.28
+        },
+        {
+          "word": "cold",
+          "start": 51.28,
+          "end": 51.58
+        },
+        {
+          "word": "shower",
+          "start": 51.58,
+          "end": 51.86
+        },
+        {
+          "word": "group",
+          "start": 51.86,
+          "end": 52.22
+        },
+        {
+          "word": "called",
+          "start": 52.22,
+          "end": 52.56
+        },
+        {
+          "word": "in",
+          "start": 52.56,
+          "end": 52.74
+        },
+        {
+          "word": "sick",
+          "start": 52.74,
+          "end": 53.02
+        },
+        {
+          "word": "29%",
+          "start": 53.02,
+          "end": 53.98
+        },
+        {
+          "word": "less.",
+          "start": 53.98,
+          "end": 54.34
+        },
+        {
+          "word": "Number",
+          "start": 54.94,
+          "end": 55.06
+        },
+        {
+          "word": "three,",
+          "start": 55.06,
+          "end": 55.52
+        },
+        {
+          "word": "yawn",
+          "start": 55.86,
+          "end": 56.0
+        },
+        {
+          "word": "on",
+          "start": 56.0,
+          "end": 56.22
+        },
+        {
+          "word": "purpose.",
+          "start": 56.22,
+          "end": 56.6
+        },
+        {
+          "word": "One",
+          "start": 57.26,
+          "end": 57.44
+        },
+        {
+          "word": "leading",
+          "start": 57.44,
+          "end": 57.7
+        },
+        {
+          "word": "theory",
+          "start": 57.7,
+          "end": 58.06
+        }
+      ]
+    },
+    {
+      "start": 58.06,
+      "end": 63.4,
+      "text": "suggests a deep yawn pulls in cool air and fresh blood to cool the brain down and wake it up.",
+      "words": [
+        {
+          "word": "suggests",
+          "start": 58.06,
+          "end": 58.54
+        },
+        {
+          "word": "a",
+          "start": 58.54,
+          "end": 58.86
+        },
+        {
+          "word": "deep",
+          "start": 58.86,
+          "end": 59.08
+        },
+        {
+          "word": "yawn",
+          "start": 59.08,
+          "end": 59.44
+        },
+        {
+          "word": "pulls",
+          "start": 59.44,
+          "end": 59.8
+        },
+        {
+          "word": "in",
+          "start": 59.8,
+          "end": 60.04
+        },
+        {
+          "word": "cool",
+          "start": 60.04,
+          "end": 60.32
+        },
+        {
+          "word": "air",
+          "start": 60.32,
+          "end": 60.7
+        },
+        {
+          "word": "and",
+          "start": 60.7,
+          "end": 60.92
+        },
+        {
+          "word": "fresh",
+          "start": 60.92,
+          "end": 61.16
+        },
+        {
+          "word": "blood",
+          "start": 61.16,
+          "end": 61.48
+        },
+        {
+          "word": "to",
+          "start": 61.48,
+          "end": 61.72
+        },
+        {
+          "word": "cool",
+          "start": 61.72,
+          "end": 61.94
+        },
+        {
+          "word": "the",
+          "start": 61.94,
+          "end": 62.12
+        },
+        {
+          "word": "brain",
+          "start": 62.12,
+          "end": 62.34
+        },
+        {
+          "word": "down",
+          "start": 62.34,
+          "end": 62.68
+        },
+        {
+          "word": "and",
+          "start": 62.68,
+          "end": 62.86
+        },
+        {
+          "word": "wake",
+          "start": 62.86,
+          "end": 63.02
+        },
+        {
+          "word": "it",
+          "start": 63.02,
+          "end": 63.18
+        },
+        {
+          "word": "up.",
+          "start": 63.18,
+          "end": 63.4
+        }
+      ]
+    },
+    {
+      "start": 64.0,
+      "end": 68.76,
+      "text": "People really do yawn more in winter, though brain cooling itself is still just a theory.",
+      "words": [
+        {
+          "word": "People",
+          "start": 64.0,
+          "end": 64.22
+        },
+        {
+          "word": "really",
+          "start": 64.22,
+          "end": 64.52
+        },
+        {
+          "word": "do",
+          "start": 64.52,
+          "end": 64.76
+        },
+        {
+          "word": "yawn",
+          "start": 64.76,
+          "end": 65.08
+        },
+        {
+          "word": "more",
+          "start": 65.08,
+          "end": 65.32
+        },
+        {
+          "word": "in",
+          "start": 65.32,
+          "end": 65.52
+        },
+        {
+          "word": "winter,",
+          "start": 65.52,
+          "end": 65.84
+        },
+        {
+          "word": "though",
+          "start": 66.28,
+          "end": 66.44
+        },
+        {
+          "word": "brain",
+          "start": 66.44,
+          "end": 66.76
+        },
+        {
+          "word": "cooling",
+          "start": 66.76,
+          "end": 67.1
+        },
+        {
+          "word": "itself",
+          "start": 67.1,
+          "end": 67.48
+        },
+        {
+          "word": "is",
+          "start": 67.48,
+          "end": 67.72
+        },
+        {
+          "word": "still",
+          "start": 67.72,
+          "end": 67.96
+        },
+        {
+          "word": "just",
+          "start": 67.96,
+          "end": 68.22
+        },
+        {
+          "word": "a",
+          "start": 68.22,
+          "end": 68.36
+        },
+        {
+          "word": "theory.",
+          "start": 68.36,
+          "end": 68.76
+        }
+      ]
+    },
+    {
+      "start": 69.4,
+      "end": 73.1,
+      "text": "Number four, use the exact same scent every time you sit down to work.",
+      "words": [
+        {
+          "word": "Number",
+          "start": 69.4,
+          "end": 69.4
+        },
+        {
+          "word": "four,",
+          "start": 69.4,
+          "end": 69.82
+        },
+        {
+          "word": "use",
+          "start": 70.22,
+          "end": 70.3
+        },
+        {
+          "word": "the",
+          "start": 70.3,
+          "end": 70.46
+        },
+        {
+          "word": "exact",
+          "start": 70.46,
+          "end": 70.82
+        },
+        {
+          "word": "same",
+          "start": 70.82,
+          "end": 71.16
+        },
+        {
+          "word": "scent",
+          "start": 71.16,
+          "end": 71.38
+        },
+        {
+          "word": "every",
+          "start": 71.38,
+          "end": 71.7
+        },
+        {
+          "word": "time",
+          "start": 71.7,
+          "end": 72.0
+        },
+        {
+          "word": "you",
+          "start": 72.0,
+          "end": 72.2
+        },
+        {
+          "word": "sit",
+          "start": 72.2,
+          "end": 72.4
+        },
+        {
+          "word": "down",
+          "start": 72.4,
+          "end": 72.64
+        },
+        {
+          "word": "to",
+          "start": 72.64,
+          "end": 72.82
+        },
+        {
+          "word": "work.",
+          "start": 72.82,
+          "end": 73.1
+        }
+      ]
+    },
+    {
+      "start": 73.96,
+      "end": 76.9,
+      "text": "Smell is the only sense wired straight into your memory center,",
+      "words": [
+        {
+          "word": "Smell",
+          "start": 73.96,
+          "end": 74.06
+        },
+        {
+          "word": "is",
+          "start": 74.06,
+          "end": 74.22
+        },
+        {
+          "word": "the",
+          "start": 74.22,
+          "end": 74.38
+        },
+        {
+          "word": "only",
+          "start": 74.38,
+          "end": 74.68
+        },
+        {
+          "word": "sense",
+          "start": 74.68,
+          "end": 74.98
+        },
+        {
+          "word": "wired",
+          "start": 74.98,
+          "end": 75.36
+        },
+        {
+          "word": "straight",
+          "start": 75.36,
+          "end": 75.82
+        },
+        {
+          "word": "into",
+          "start": 75.82,
+          "end": 76.02
+        },
+        {
+          "word": "your",
+          "start": 76.02,
+          "end": 76.22
+        },
+        {
+          "word": "memory",
+          "start": 76.22,
+          "end": 76.48
+        },
+        {
+          "word": "center,",
+          "start": 76.48,
+          "end": 76.9
+        }
+      ]
+    },
+    {
+      "start": 77.24,
+      "end": 82.5,
+      "text": "so your brain links that scent to focus. In one study, smelling rose while learning",
+      "words": [
+        {
+          "word": "so",
+          "start": 77.24,
+          "end": 77.5
+        },
+        {
+          "word": "your",
+          "start": 77.5,
+          "end": 77.66
+        },
+        {
+          "word": "brain",
+          "start": 77.66,
+          "end": 78.0
+        },
+        {
+          "word": "links",
+          "start": 78.0,
+          "end": 78.28
+        },
+        {
+          "word": "that",
+          "start": 78.28,
+          "end": 78.54
+        },
+        {
+          "word": "scent",
+          "start": 78.54,
+          "end": 78.76
+        },
+        {
+          "word": "to",
+          "start": 78.76,
+          "end": 78.98
+        },
+        {
+          "word": "focus.",
+          "start": 78.98,
+          "end": 79.28
+        },
+        {
+          "word": "In",
+          "start": 80.02,
+          "end": 80.14
+        },
+        {
+          "word": "one",
+          "start": 80.14,
+          "end": 80.36
+        },
+        {
+          "word": "study,",
+          "start": 80.36,
+          "end": 80.74
+        },
+        {
+          "word": "smelling",
+          "start": 81.36,
+          "end": 81.48
+        },
+        {
+          "word": "rose",
+          "start": 81.48,
+          "end": 81.92
+        },
+        {
+          "word": "while",
+          "start": 81.92,
+          "end": 82.2
+        },
+        {
+          "word": "learning",
+          "start": 82.2,
+          "end": 82.5
+        }
+      ]
+    },
+    {
+      "start": 82.5,
+      "end": 86.06,
+      "text": "helped people remember more when that same scent returned during sleep.",
+      "words": [
+        {
+          "word": "helped",
+          "start": 82.5,
+          "end": 82.8
+        },
+        {
+          "word": "people",
+          "start": 82.8,
+          "end": 83.2
+        },
+        {
+          "word": "remember",
+          "start": 83.2,
+          "end": 83.56
+        },
+        {
+          "word": "more",
+          "start": 83.56,
+          "end": 83.92
+        },
+        {
+          "word": "when",
+          "start": 83.92,
+          "end": 84.12
+        },
+        {
+          "word": "that",
+          "start": 84.12,
+          "end": 84.3
+        },
+        {
+          "word": "same",
+          "start": 84.3,
+          "end": 84.62
+        },
+        {
+          "word": "scent",
+          "start": 84.62,
+          "end": 84.92
+        },
+        {
+          "word": "returned",
+          "start": 84.92,
+          "end": 85.34
+        },
+        {
+          "word": "during",
+          "start": 85.34,
+          "end": 85.68
+        },
+        {
+          "word": "sleep.",
+          "start": 85.68,
+          "end": 86.06
+        }
+      ]
+    },
+    {
+      "start": 86.06,
+      "end": 91.48,
+      "text": "Number five, sit for three minutes without your phone. It trains your attention to stay put.",
+      "words": [
+        {
+          "word": "Number",
+          "start": 86.06,
+          "end": 86.74
+        },
+        {
+          "word": "five,",
+          "start": 86.74,
+          "end": 87.24
+        },
+        {
+          "word": "sit",
+          "start": 87.5,
+          "end": 87.58
+        },
+        {
+          "word": "for",
+          "start": 87.58,
+          "end": 87.8
+        },
+        {
+          "word": "three",
+          "start": 87.8,
+          "end": 88.08
+        },
+        {
+          "word": "minutes",
+          "start": 88.08,
+          "end": 88.34
+        },
+        {
+          "word": "without",
+          "start": 88.34,
+          "end": 88.64
+        },
+        {
+          "word": "your",
+          "start": 88.64,
+          "end": 88.84
+        },
+        {
+          "word": "phone.",
+          "start": 88.84,
+          "end": 89.18
+        },
+        {
+          "word": "It",
+          "start": 89.84,
+          "end": 89.86
+        },
+        {
+          "word": "trains",
+          "start": 89.86,
+          "end": 90.14
+        },
+        {
+          "word": "your",
+          "start": 90.14,
+          "end": 90.32
+        },
+        {
+          "word": "attention",
+          "start": 90.32,
+          "end": 90.64
+        },
+        {
+          "word": "to",
+          "start": 90.64,
+          "end": 90.94
+        },
+        {
+          "word": "stay",
+          "start": 90.94,
+          "end": 91.18
+        },
+        {
+          "word": "put.",
+          "start": 91.18,
+          "end": 91.48
+        }
+      ]
+    },
+    {
+      "start": 92.2,
+      "end": 98.08,
+      "text": "Sounds simple, yet in a University of Virginia study, 12 out of 18 men chose to give themselves",
+      "words": [
+        {
+          "word": "Sounds",
+          "start": 92.2,
+          "end": 92.4
+        },
+        {
+          "word": "simple,",
+          "start": 92.4,
+          "end": 92.9
+        },
+        {
+          "word": "yet",
+          "start": 93.14,
+          "end": 93.38
+        },
+        {
+          "word": "in",
+          "start": 93.38,
+          "end": 93.54
+        },
+        {
+          "word": "a",
+          "start": 93.54,
+          "end": 93.64
+        },
+        {
+          "word": "University",
+          "start": 93.64,
+          "end": 94.06
+        },
+        {
+          "word": "of",
+          "start": 94.06,
+          "end": 94.42
+        },
+        {
+          "word": "Virginia",
+          "start": 94.42,
+          "end": 94.82
+        },
+        {
+          "word": "study,",
+          "start": 94.82,
+          "end": 95.3
+        },
+        {
+          "word": "12",
+          "start": 95.82,
+          "end": 95.98
+        },
+        {
+          "word": "out",
+          "start": 95.98,
+          "end": 96.16
+        },
+        {
+          "word": "of",
+          "start": 96.16,
+          "end": 96.3
+        },
+        {
+          "word": "18",
+          "start": 96.3,
+          "end": 96.64
+        },
+        {
+          "word": "men",
+          "start": 96.64,
+          "end": 96.96
+        },
+        {
+          "word": "chose",
+          "start": 96.96,
+          "end": 97.26
+        },
+        {
+          "word": "to",
+          "start": 97.26,
+          "end": 97.52
+        },
+        {
+          "word": "give",
+          "start": 97.52,
+          "end": 97.66
+        },
+        {
+          "word": "themselves",
+          "start": 97.66,
+          "end": 98.08
+        }
+      ]
+    },
+    {
+      "start": 98.08,
+      "end": 102.2,
+      "text": "an electric shock rather than sit alone with their thoughts for 15 minutes.",
+      "words": [
+        {
+          "word": "an",
+          "start": 98.08,
+          "end": 98.32
+        },
+        {
+          "word": "electric",
+          "start": 98.32,
+          "end": 98.74
+        },
+        {
+          "word": "shock",
+          "start": 98.74,
+          "end": 99.22
+        },
+        {
+          "word": "rather",
+          "start": 99.22,
+          "end": 99.62
+        },
+        {
+          "word": "than",
+          "start": 99.62,
+          "end": 99.92
+        },
+        {
+          "word": "sit",
+          "start": 99.92,
+          "end": 100.08
+        },
+        {
+          "word": "alone",
+          "start": 100.08,
+          "end": 100.42
+        },
+        {
+          "word": "with",
+          "start": 100.42,
+          "end": 100.68
+        },
+        {
+          "word": "their",
+          "start": 100.68,
+          "end": 100.82
+        },
+        {
+          "word": "thoughts",
+          "start": 100.82,
+          "end": 101.18
+        },
+        {
+          "word": "for",
+          "start": 101.18,
+          "end": 101.46
+        },
+        {
+          "word": "15",
+          "start": 101.46,
+          "end": 101.78
+        },
+        {
+          "word": "minutes.",
+          "start": 101.78,
+          "end": 102.2
+        }
+      ]
+    },
+    {
+      "start": 102.94,
+      "end": 108.5,
+      "text": "Number six, hold a 30-second plank before a hard task. It gets your heart pumping and wakes up",
+      "words": [
+        {
+          "word": "Number",
+          "start": 102.94,
+          "end": 102.94
+        },
+        {
+          "word": "six,",
+          "start": 102.94,
+          "end": 103.3
+        },
+        {
+          "word": "hold",
+          "start": 103.74,
+          "end": 103.88
+        },
+        {
+          "word": "a",
+          "start": 103.88,
+          "end": 104.06
+        },
+        {
+          "word": "30-second",
+          "start": 104.06,
+          "end": 104.7
+        },
+        {
+          "word": "plank",
+          "start": 104.7,
+          "end": 105.0
+        },
+        {
+          "word": "before",
+          "start": 105.0,
+          "end": 105.34
+        },
+        {
+          "word": "a",
+          "start": 105.34,
+          "end": 105.5
+        },
+        {
+          "word": "hard",
+          "start": 105.5,
+          "end": 105.76
+        },
+        {
+          "word": "task.",
+          "start": 105.76,
+          "end": 106.22
+        },
+        {
+          "word": "It",
+          "start": 106.68,
+          "end": 106.86
+        },
+        {
+          "word": "gets",
+          "start": 106.86,
+          "end": 107.04
+        },
+        {
+          "word": "your",
+          "start": 107.04,
+          "end": 107.22
+        },
+        {
+          "word": "heart",
+          "start": 107.22,
+          "end": 107.46
+        },
+        {
+          "word": "pumping",
+          "start": 107.46,
+          "end": 107.82
+        },
+        {
+          "word": "and",
+          "start": 107.82,
+          "end": 108.14
+        },
+        {
+          "word": "wakes",
+          "start": 108.14,
+          "end": 108.32
+        },
+        {
+          "word": "up",
+          "start": 108.32,
+          "end": 108.5
+        }
+      ]
+    },
+    {
+      "start": 108.5,
+      "end": 113.88,
+      "text": "your body. Short 10-minute bursts of exercise are proven to give focus a small lift,",
+      "words": [
+        {
+          "word": "your",
+          "start": 108.5,
+          "end": 108.66
+        },
+        {
+          "word": "body.",
+          "start": 108.66,
+          "end": 108.98
+        },
+        {
+          "word": "Short",
+          "start": 109.88,
+          "end": 109.88
+        },
+        {
+          "word": "10-minute",
+          "start": 109.88,
+          "end": 110.38
+        },
+        {
+          "word": "bursts",
+          "start": 110.38,
+          "end": 110.74
+        },
+        {
+          "word": "of",
+          "start": 110.74,
+          "end": 110.94
+        },
+        {
+          "word": "exercise",
+          "start": 110.94,
+          "end": 111.46
+        },
+        {
+          "word": "are",
+          "start": 111.46,
+          "end": 111.88
+        },
+        {
+          "word": "proven",
+          "start": 111.88,
+          "end": 112.18
+        },
+        {
+          "word": "to",
+          "start": 112.18,
+          "end": 112.42
+        },
+        {
+          "word": "give",
+          "start": 112.42,
+          "end": 112.58
+        },
+        {
+          "word": "focus",
+          "start": 112.58,
+          "end": 113.0
+        },
+        {
+          "word": "a",
+          "start": 113.0,
+          "end": 113.22
+        },
+        {
+          "word": "small",
+          "start": 113.22,
+          "end": 113.5
+        },
+        {
+          "word": "lift,",
+          "start": 113.5,
+          "end": 113.88
+        }
+      ]
+    },
+    {
+      "start": 113.88,
+      "end": 117.32,
+      "text": "though a plank that's short hasn't been tested directly yet.",
+      "words": [
+        {
+          "word": "though",
+          "start": 113.88,
+          "end": 114.4
+        },
+        {
+          "word": "a",
+          "start": 114.4,
+          "end": 114.54
+        },
+        {
+          "word": "plank",
+          "start": 114.54,
+          "end": 114.72
+        },
+        {
+          "word": "that's",
+          "start": 114.72,
+          "end": 115.06
+        },
+        {
+          "word": "short",
+          "start": 115.06,
+          "end": 115.32
+        },
+        {
+          "word": "hasn't",
+          "start": 115.32,
+          "end": 115.7
+        },
+        {
+          "word": "been",
+          "start": 115.7,
+          "end": 115.88
+        },
+        {
+          "word": "tested",
+          "start": 115.88,
+          "end": 116.24
+        },
+        {
+          "word": "directly",
+          "start": 116.24,
+          "end": 116.64
+        },
+        {
+          "word": "yet.",
+          "start": 116.64,
+          "end": 117.32
+        }
+      ]
+    },
+    {
+      "start": 117.78,
+      "end": 122.8,
+      "text": "Number seven, splash cold water on your face. This instantly triggers your diving reflex,",
+      "words": [
+        {
+          "word": "Number",
+          "start": 117.78,
+          "end": 117.78
+        },
+        {
+          "word": "seven,",
+          "start": 117.78,
+          "end": 118.2
+        },
+        {
+          "word": "splash",
+          "start": 118.62,
+          "end": 118.68
+        },
+        {
+          "word": "cold",
+          "start": 118.68,
+          "end": 119.14
+        },
+        {
+          "word": "water",
+          "start": 119.14,
+          "end": 119.48
+        },
+        {
+          "word": "on",
+          "start": 119.48,
+          "end": 119.66
+        },
+        {
+          "word": "your",
+          "start": 119.66,
+          "end": 119.8
+        },
+        {
+          "word": "face.",
+          "start": 119.8,
+          "end": 120.12
+        },
+        {
+          "word": "This",
+          "start": 120.84,
+          "end": 120.84
+        },
+        {
+          "word": "instantly",
+          "start": 120.84,
+          "end": 121.32
+        },
+        {
+          "word": "triggers",
+          "start": 121.32,
+          "end": 121.76
+        },
+        {
+          "word": "your",
+          "start": 121.76,
+          "end": 121.96
+        },
+        {
+          "word": "diving",
+          "start": 121.96,
+          "end": 122.3
+        },
+        {
+          "word": "reflex,",
+          "start": 122.3,
+          "end": 122.8
+        }
+      ]
+    },
+    {
+      "start": 123.24,
+      "end": 126.64,
+      "text": "slowing your heart rate within seconds. That one is rock solid.",
+      "words": [
+        {
+          "word": "slowing",
+          "start": 123.24,
+          "end": 123.32
+        },
+        {
+          "word": "your",
+          "start": 123.32,
+          "end": 123.6
+        },
+        {
+          "word": "heart",
+          "start": 123.6,
+          "end": 123.84
+        },
+        {
+          "word": "rate",
+          "start": 123.84,
+          "end": 124.1
+        },
+        {
+          "word": "within",
+          "start": 124.1,
+          "end": 124.36
+        },
+        {
+          "word": "seconds.",
+          "start": 124.36,
+          "end": 124.84
+        },
+        {
+          "word": "That",
+          "start": 125.32,
+          "end": 125.5
+        },
+        {
+          "word": "one",
+          "start": 125.5,
+          "end": 125.72
+        },
+        {
+          "word": "is",
+          "start": 125.72,
+          "end": 125.9
+        },
+        {
+          "word": "rock",
+          "start": 125.9,
+          "end": 126.2
+        },
+        {
+          "word": "solid.",
+          "start": 126.2,
+          "end": 126.64
+        }
+      ]
+    },
+    {
+      "start": 127.46,
+      "end": 130.1,
+      "text": "Number eight, say what you're grateful for out loud in the mirror.",
+      "words": [
+        {
+          "word": "Number",
+          "start": 127.46,
+          "end": 127.46
+        },
+        {
+          "word": "eight,",
+          "start": 127.46,
+          "end": 127.7
+        },
+        {
+          "word": "say",
+          "start": 127.9,
+          "end": 128.0
+        },
+        {
+          "word": "what",
+          "start": 128.0,
+          "end": 128.16
+        },
+        {
+          "word": "you're",
+          "start": 128.16,
+          "end": 128.46
+        },
+        {
+          "word": "grateful",
+          "start": 128.46,
+          "end": 128.74
+        },
+        {
+          "word": "for",
+          "start": 128.74,
+          "end": 129.0
+        },
+        {
+          "word": "out",
+          "start": 129.0,
+          "end": 129.24
+        },
+        {
+          "word": "loud",
+          "start": 129.24,
+          "end": 129.52
+        },
+        {
+          "word": "in",
+          "start": 129.52,
+          "end": 129.72
+        },
+        {
+          "word": "the",
+          "start": 129.72,
+          "end": 129.82
+        },
+        {
+          "word": "mirror.",
+          "start": 129.82,
+          "end": 130.1
+        }
+      ]
+    },
+    {
+      "start": 130.66,
+      "end": 135.82,
+      "text": "Across 27 studies, practicing gratitude gave mood a real, measurable lift.",
+      "words": [
+        {
+          "word": "Across",
+          "start": 130.66,
+          "end": 130.94
+        },
+        {
+          "word": "27",
+          "start": 130.94,
+          "end": 131.5
+        },
+        {
+          "word": "studies,",
+          "start": 131.5,
+          "end": 132.1
+        },
+        {
+          "word": "practicing",
+          "start": 132.54,
+          "end": 132.9
+        },
+        {
+          "word": "gratitude",
+          "start": 132.9,
+          "end": 133.48
+        },
+        {
+          "word": "gave",
+          "start": 133.48,
+          "end": 133.88
+        },
+        {
+          "word": "mood",
+          "start": 133.88,
+          "end": 134.18
+        },
+        {
+          "word": "a",
+          "start": 134.18,
+          "end": 134.38
+        },
+        {
+          "word": "real,",
+          "start": 134.38,
+          "end": 134.8
+        },
+        {
+          "word": "measurable",
+          "start": 134.98,
+          "end": 135.38
+        },
+        {
+          "word": "lift.",
+          "start": 135.38,
+          "end": 135.82
+        }
+      ]
+    },
+    {
+      "start": 136.42,
+      "end": 143.34,
+      "text": "The mirror part hasn't been tested in a lab, but looking yourself in the eye makes it much",
+      "words": [
+        {
+          "word": "The",
+          "start": 136.42,
+          "end": 136.56
+        },
+        {
+          "word": "mirror",
+          "start": 136.56,
+          "end": 136.8
+        },
+        {
+          "word": "part",
+          "start": 136.8,
+          "end": 137.1
+        },
+        {
+          "word": "hasn't",
+          "start": 137.1,
+          "end": 137.44
+        },
+        {
+          "word": "been",
+          "start": 137.44,
+          "end": 137.62
+        },
+        {
+          "word": "tested",
+          "start": 137.62,
+          "end": 137.98
+        },
+        {
+          "word": "in",
+          "start": 137.98,
+          "end": 138.2
+        },
+        {
+          "word": "a",
+          "start": 138.2,
+          "end": 138.36
+        },
+        {
+          "word": "lab,",
+          "start": 138.36,
+          "end": 138.64
+        },
+        {
+          "word": "but",
+          "start": 138.94,
+          "end": 139.18
+        },
+        {
+          "word": "looking",
+          "start": 139.18,
+          "end": 139.44
+        },
+        {
+          "word": "yourself",
+          "start": 139.44,
+          "end": 139.84
+        },
+        {
+          "word": "in",
+          "start": 139.84,
+          "end": 140.08
+        },
+        {
+          "word": "the",
+          "start": 140.08,
+          "end": 140.2
+        },
+        {
+          "word": "eye",
+          "start": 140.2,
+          "end": 140.5
+        },
+        {
+          "word": "makes",
+          "start": 140.5,
+          "end": 140.74
+        },
+        {
+          "word": "it",
+          "start": 140.74,
+          "end": 143.34
+        },
+        {
+          "word": "much",
+          "start": 143.34,
+          "end": 143.34
+        }
+      ]
+    },
+    {
+      "start": 143.34,
+      "end": 147.16,
+      "text": "easier to rewire your brain overnight. Repeating them daily is what does.",
+      "words": [
+        {
+          "word": "easier",
+          "start": 143.34,
+          "end": 143.38
+        },
+        {
+          "word": "to",
+          "start": 143.38,
+          "end": 143.38
+        },
+        {
+          "word": "rewire",
+          "start": 143.38,
+          "end": 143.76
+        },
+        {
+          "word": "your",
+          "start": 143.76,
+          "end": 143.96
+        },
+        {
+          "word": "brain",
+          "start": 143.96,
+          "end": 144.32
+        },
+        {
+          "word": "overnight.",
+          "start": 144.32,
+          "end": 144.84
+        },
+        {
+          "word": "Repeating",
+          "start": 145.5,
+          "end": 145.84
+        },
+        {
+          "word": "them",
+          "start": 145.84,
+          "end": 146.02
+        },
+        {
+          "word": "daily",
+          "start": 146.02,
+          "end": 146.34
+        },
+        {
+          "word": "is",
+          "start": 146.34,
+          "end": 146.64
+        },
+        {
+          "word": "what",
+          "start": 146.64,
+          "end": 146.82
+        },
+        {
+          "word": "does.",
+          "start": 146.82,
+          "end": 147.16
+        }
+      ]
+    },
+    {
+      "start": 147.84,
+      "end": 150.72,
+      "text": "You don't have to overhaul your whole life to change your brain,",
+      "words": [
+        {
+          "word": "You",
+          "start": 147.84,
+          "end": 147.94
+        },
+        {
+          "word": "don't",
+          "start": 147.94,
+          "end": 148.12
+        },
+        {
+          "word": "have",
+          "start": 148.12,
+          "end": 148.28
+        },
+        {
+          "word": "to",
+          "start": 148.28,
+          "end": 148.42
+        },
+        {
+          "word": "overhaul",
+          "start": 148.42,
+          "end": 148.9
+        },
+        {
+          "word": "your",
+          "start": 148.9,
+          "end": 149.14
+        },
+        {
+          "word": "whole",
+          "start": 149.14,
+          "end": 149.44
+        },
+        {
+          "word": "life",
+          "start": 149.44,
+          "end": 149.7
+        },
+        {
+          "word": "to",
+          "start": 149.7,
+          "end": 149.88
+        },
+        {
+          "word": "change",
+          "start": 149.88,
+          "end": 150.16
+        },
+        {
+          "word": "your",
+          "start": 150.16,
+          "end": 150.38
+        },
+        {
+          "word": "brain,",
+          "start": 150.38,
+          "end": 150.72
+        }
+      ]
+    },
+    {
+      "start": 151.14,
+      "end": 156.76,
+      "text": "just repeat the small things consistently. Send this to someone who thinks they're too old to change.",
+      "words": [
+        {
+          "word": "just",
+          "start": 151.14,
+          "end": 151.32
+        },
+        {
+          "word": "repeat",
+          "start": 151.32,
+          "end": 151.7
+        },
+        {
+          "word": "the",
+          "start": 151.7,
+          "end": 151.92
+        },
+        {
+          "word": "small",
+          "start": 151.92,
+          "end": 152.2
+        },
+        {
+          "word": "things",
+          "start": 152.2,
+          "end": 152.62
+        },
+        {
+          "word": "consistently.",
+          "start": 152.62,
+          "end": 153.24
+        },
+        {
+          "word": "Send",
+          "start": 154.04,
+          "end": 154.14
+        },
+        {
+          "word": "this",
+          "start": 154.14,
+          "end": 154.36
+        },
+        {
+          "word": "to",
+          "start": 154.36,
+          "end": 154.54
+        },
+        {
+          "word": "someone",
+          "start": 154.54,
+          "end": 154.86
+        },
+        {
+          "word": "who",
+          "start": 154.86,
+          "end": 155.22
+        },
+        {
+          "word": "thinks",
+          "start": 155.22,
+          "end": 155.46
+        },
+        {
+          "word": "they're",
+          "start": 155.46,
+          "end": 155.78
+        },
+        {
+          "word": "too",
+          "start": 155.78,
+          "end": 155.92
+        },
+        {
+          "word": "old",
+          "start": 155.92,
+          "end": 156.2
+        },
+        {
+          "word": "to",
+          "start": 156.2,
+          "end": 156.4
+        },
+        {
+          "word": "change.",
+          "start": 156.4,
+          "end": 156.76
+        }
+      ]
+    }
+  ]
+}
