@@ -253,7 +253,6 @@ async function main() {
   const isPreview = args.includes('--preview');
   const isMixOnly = args.includes('--mix-only');
   const timesIdx = args.indexOf('--times');
-  // Credit-saving default: ONLY 2 preview PNGs (t = 18 and t = 65)
   const previewTimes =
     timesIdx !== -1 && args[timesIdx + 1]
       ? args[timesIdx + 1].split(',').map(Number)
@@ -288,8 +287,12 @@ async function main() {
       await renderFullVideo(page, duration, audioMaster);
     }
   } finally {
-    if (browser) await browser.close();
-    server.close();
+    try {
+      if (browser) await browser.close();
+    } catch (_) {}
+    try {
+      server.close();
+    } catch (_) {}
   }
 }
 
