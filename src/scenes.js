@@ -1,13 +1,12 @@
 // 10-Beat High-Density 2.5D Documentary Motion Graphics Timeline (1080x1920, 30fps)
-// Every habit features 2-3 visual sub-beats (cutting/moving every 3-5s) with easeInOutCubic / easeOutBack
-// camera push-ins, whip-pans, 8-pip top-right habit tracker, flush facial anatomy, and anatomical brain cutaways.
+// Features full-world camera choreography (backgrounds + character + props move together),
+// dramatic 2.0x-2.35x zoom-ins straight into the protagonist's translucent anatomical brain,
+// subtle handheld documentary drift, whip-pans, and 8-pip top-right habit tracker.
 
 import {
   clamp,
   lerp,
-  invLerp,
   easeInOutCubic,
-  easeOutBack,
   smoothRange,
   popRange,
   hexToRgba,
@@ -32,10 +31,10 @@ import {
 
 // Exact Beat Start/End Boundaries synced 1:1 with audio/voiceover.mp3 & captions.json
 const T = {
-  B1_END: 20.75,   // Intro + Juggling Neuroplasticity Study (t=18 is verified here!)
+  B1_END: 20.75,   // Intro + Juggling Neuroplasticity Study
   H1_END: 38.60,   // Habit 1: Non-Dominant Toothbrush
   H2_END: 54.75,   // Habit 2: 30s Cold Shower
-  H3_END: 69.20,   // Habit 3: Intentional Yawn (t=65 is verified here!)
+  H3_END: 69.20,   // Habit 3: Intentional Yawn
   H4_END: 86.25,   // Habit 4: Exact Same Work Scent (Rose)
   H5_END: 102.70,  // Habit 5: 3 Mins Without Phone (12/18 Electric Shock study)
   H6_END: 117.55,  // Habit 6: 30s Plank Before Hard Task
@@ -140,29 +139,58 @@ function whipCut(ctx, t, cutT, drawA, drawB, mode = 'horizontal') {
   ctx.restore();
 }
 
-function applyCamera(ctx, scale, focusX = 540, focusY = 1040) {
-  ctx.translate(540, 1040);
-  ctx.scale(scale, scale);
-  ctx.translate(-focusX, -focusY);
+/**
+ * Full-world camera transform with automatic edge-clamping (never exposes empty black borders)
+ * plus subtle organic handheld documentary breathing drift.
+ */
+function applyWorldCamera(ctx, time, scale, focusX = 540, focusY = 980, viewY = 980, driftAmp = 1.0) {
+  const s = Math.max(1.03, scale);
+  const driftX = Math.sin(time * 0.85) * 10 * driftAmp;
+  const driftY = Math.cos(time * 0.65) * 8 * driftAmp;
+
+  const minFX = 540 / s;
+  const maxFX = 1080 - 540 / s;
+  const fx = clamp(focusX + driftX, Math.min(minFX, 540), Math.max(maxFX, 540));
+
+  const minFY = viewY / s;
+  const maxFY = 1920 - (1920 - viewY) / s;
+  const fy = clamp(focusY + driftY, Math.min(minFY, viewY), Math.max(maxFY, viewY));
+
+  ctx.fillStyle = '#15110e';
+  ctx.fillRect(0, 0, 1080, 1920);
+
+  ctx.translate(540, viewY);
+  ctx.scale(s, s);
+  ctx.translate(-fx, -fy);
 }
 
 // ============================================================================
 // BEAT 1 (0.00s - 20.75s): Intro & Juggling Neuroplasticity Study
-// Sub-beat 1A (0..12.2s): Living room full-body smooth 3-ball cascade juggling
-// Sub-beat 1B (12.2..17.9s): Zoom in + Cranial Brain Scan as hMT/V5 swells & glows gold
-// Sub-beat 1C (17.9..20.75s): Balls caught -> hMT/V5 shrinks back (t = 18.0s Preview 1!)
+// Sub-beat 1A (0..12.0s): Dynamic push-in & arc pan on living room juggling
+// Sub-beat 1B (12.0..18.2s): Dramatic 2.35x ZOOM INTO HER BRAIN as hMT/V5 swells & glows gold!
+// Sub-beat 1C (18.2..20.75s): Pull back out as balls are caught & hMT/V5 shrinks back
 // ============================================================================
 function renderBeat1_IntroJuggling(ctx, t) {
-  const isScanZoom = t >= 12.0;
   const stoppedJuggling = t >= 18.25;
-  const zoomP = smoothRange(12.0, 13.4, t);
-  const camScale = lerp(1.02, 1.12, zoomP);
-  const camY = lerp(1080, 1110, zoomP);
+  const introPush = smoothRange(0.2, 11.5, t);
+  const brainZoomIn = smoothRange(11.8, 13.3, t);
+  const brainPullOut = smoothRange(18.2, 20.1, t);
+  const brainFocus = brainZoomIn * (1 - brainPullOut);
 
-  drawLivingRoom(ctx, { time: t, camX: 0, camY: (camY - 1080) * 0.4, floorY: 1745 });
+  const camScale = lerp(lerp(1.04, 1.28, introPush), 2.35, brainFocus);
+  const camFocusX = 540 + Math.sin(t * 0.9) * 28 * (1 - brainFocus);
+  const camFocusY = lerp(lerp(1220, 1160, introPush), 1090, brainFocus);
+
+  const growUp = smoothRange(13.0, 16.8, t);
+  const shrinkBack = smoothRange(18.4, 20.1, t);
+  const v5Swelling = clamp(growUp * (1 - shrinkBack), 0, 1);
+  const v5Glow = clamp(0.32 + 0.68 * v5Swelling, 0.28, 1);
+  const xrayAlpha = clamp(brainFocus * 0.96, 0, 1);
 
   ctx.save();
-  applyCamera(ctx, camScale, 540, camY);
+  applyWorldCamera(ctx, t, camScale, camFocusX, camFocusY, 980, 1.0);
+
+  drawLivingRoom(ctx, { time: t, camX: (camFocusX - 540) * 0.5, camY: (camFocusY - 1080) * 0.4, floorY: 1745 });
 
   // Compute smooth 3-ball cascade juggling arcs & active hand catches!
   const jSpeed = 3.2;
@@ -173,7 +201,7 @@ function renderBeat1_IntroJuggling(ctx, t) {
   const rCatchX = 665 + Math.cos(t * jSpeed * Math.PI + Math.PI) * 34 * (1 - stopCatchBlend);
   const rCatchY = 1340 + Math.sin(t * jSpeed * Math.PI + Math.PI) * 26 * (1 - stopCatchBlend);
 
-  const anchors = drawProtagonist(ctx, {
+  drawProtagonist(ctx, {
     x: 540,
     y: 1465,
     scale: 1.0,
@@ -184,6 +212,14 @@ function renderBeat1_IntroJuggling(ctx, t) {
     lookY: stoppedJuggling ? 0 : -0.55,
     rightHandTarget: { x: lCatchX, y: lerp(lCatchY, 1375, stopCatchBlend) },
     leftHandTarget: { x: rCatchX, y: lerp(rCatchY, 1375, stopCatchBlend) },
+    xrayAlpha,
+    brainOpts: {
+      overallGlow: 0.55 + 0.45 * v5Swelling,
+      v5Glow,
+      v5Swelling,
+      motorGlow: 0.5 * v5Swelling,
+      networkAlpha: 0.65 * v5Swelling,
+    },
   });
 
   // 3 Glowing Amber Juggling Balls along figure-8 cascade parabola!
@@ -194,13 +230,11 @@ function renderBeat1_IntroJuggling(ctx, t) {
     const arcHeight = Math.abs(Math.sin(phase * Math.PI * 2));
     const arcY = 1290 - arcHeight * 275;
 
-    // Settle cleanly into protagonist's hands when they stop at ~18.4s
     const restX = b === 0 ? 418 : b === 1 ? 652 : 676;
     const restY = b === 2 ? 1312 : 1325;
     const bx = lerp(arcX, restX, stopCatchBlend);
     const by = lerp(arcY, restY, stopCatchBlend);
 
-    // Soft golden motion trail while airborne
     if (stopCatchBlend < 0.7) {
       ctx.strokeStyle = hexToRgba('#f6c453', 0.25 * (1 - stopCatchBlend));
       ctx.lineWidth = 4;
@@ -242,76 +276,45 @@ function renderBeat1_IntroJuggling(ctx, t) {
     });
   }
 
-  // Sub-beats 1B & 1C (12.0s..20.75s): Magnified Translucent Cranial Brain Scan above Protagonist!
-  // Keeps protagonist's flush facial features 100% unobstructed while displaying large cortical sulci!
-  if (isScanZoom) {
-    const scanAppear = popRange(12.0, 12.7, t, 1.2);
-    // Growth swells from 13.5s -> 17.6s ("actually grew"), holds bright at t=18.0s, then shrinks 18.4s -> 20.1s ("shrank right back")!
-    const growUp = smoothRange(13.2, 16.8, t);
-    const shrinkBack = smoothRange(18.45, 20.1, t);
-    const v5Swelling = clamp(growUp * (1 - shrinkBack), 0, 1);
-    const v5Glow = clamp(0.32 + 0.68 * v5Swelling, 0.28, 1);
-
-    ctx.save();
-    ctx.globalAlpha = clamp(scanAppear, 0, 1);
-
-    // Subtle golden scan projection beam linking protagonist's cranium to magnified brain scan
-    ctx.strokeStyle = 'rgba(246, 196, 83, 0.34)';
-    ctx.lineWidth = 2.2;
-    ctx.setLineDash([7, 7]);
-    ctx.beginPath();
-    ctx.moveTo(495, 985);
-    ctx.lineTo(335, 760);
-    ctx.moveTo(585, 985);
-    ctx.lineTo(745, 760);
-    ctx.stroke();
-    ctx.setLineDash([]);
-
+  // Sub-beat 1B/1C Callout Pill during Brain Zoom
+  if (brainFocus > 0.35) {
     const statusLabel =
       t >= 18.55
         ? 'STOPPED JUGGLING → SHRANK RIGHT BACK'
         : '3-MONTH JUGGLING · hMT/V5 GREW (+GRAY MATTER)';
-
-    drawAnatomicalBrain(ctx, {
+    drawStudyCard(ctx, {
       x: 540,
-      y: 630,
-      scale: 1.24 * lerp(0.9, 1, scanAppear),
-      facing: 1,
-      time: t,
-      showHeadOutline: true,
-      headOutlineAlpha: 0.78,
-      overallGlow: 0.45 + 0.55 * v5Swelling,
-      v5Glow,
-      v5Swelling,
-      motorGlow: 0.45 * v5Swelling,
-      networkAlpha: 0.55 * v5Swelling,
-      calloutText: 'hMT / V5 MOTION AREA',
-      calloutSub: statusLabel,
-      calloutSide: 'top',
+      y: 1615,
+      w: 880,
+      h: 175,
+      title: 'hMT / V5 MOTION AREA',
+      stat: statusLabel,
+      citation: 'Draganski et al. (2004, Nature) · Neuroplasticity MRI Scan',
+      progress: clamp((brainFocus - 0.35) / 0.4, 0, 1),
     });
-    ctx.restore();
   }
 }
 
 // ============================================================================
 // BEAT 2 (20.75s - 38.60s): Habit 1 — Brush Teeth With Non-Dominant Hand
-// 2A (20.75..26.3s): Bathroom mirror, switches toothbrush to LEFT hand with wobbly strokes + foam
-// 2B (26.3..30.6s): Zoom to glowing Prefrontal + Motor brain ("forced to focus on every stroke")
-// 2C (30.6..38.6s): Split study card: Calm breath vs. Snapped insult icon (Denson et al., 2011)
+// 2A (20.75..26.3s): Bathroom mirror push-in, switches toothbrush to LEFT hand
+// 2B (26.3..30.6s): 2.25x ZOOM INTO HER BRAIN ("autopilot off · full focus")
+// 2C (30.6..38.6s): Pull back + Split study card (Denson et al., 2011)
 // ============================================================================
 function renderBeat2_Toothbrush(ctx, t) {
   const localT = t - T.B1_END;
-  const sub2B = smoothRange(5.4, 6.2, localT);
+  const pushA = smoothRange(0.2, 5.2, localT);
+  const brainZoom = smoothRange(5.2, 6.3, localT) * (1 - smoothRange(9.5, 10.4, localT));
   const sub2C = t >= 30.6;
+
+  const camScale = sub2C ? 1.05 : lerp(lerp(1.08, 1.32, pushA), 2.25, brainZoom);
+  const camFocusY = sub2C ? 1120 : lerp(lerp(1120, 1050, pushA), 990, brainZoom);
+
+  ctx.save();
+  applyWorldCamera(ctx, t, camScale, 540, camFocusY, 980, 1.0);
 
   drawBathroomVanity(ctx, { time: t, vanityY: 1420 });
 
-  ctx.save();
-  const camScale = sub2C ? 0.96 : lerp(1.04, 1.22, sub2B);
-  const focusY = sub2C ? 1120 : lerp(1080, 960, sub2B);
-  applyCamera(ctx, camScale, 540, focusY);
-
-  // Deliberate slightly wobbly left-hand brushing trajectory across mouth!
   const switchP = smoothRange(0.3, 1.3, localT);
   const wobbleX = Math.sin(t * 11.5) * 18 + Math.sin(t * 19.3) * 7;
   const wobbleY = Math.cos(t * 14.2) * 8;
@@ -329,13 +332,19 @@ function renderBeat2_Toothbrush(ctx, t) {
     leftHandTarget: { x: leftBrushX, y: leftBrushY },
     leftHandProp: 'toothbrush',
     rightHandTarget: { x: 420, y: 1375 },
+    xrayAlpha: clamp(brainZoom * 0.94, 0, 1),
+    brainOpts: {
+      prefrontalGlow: 1.0,
+      motorGlow: 0.95,
+      networkAlpha: 0.85,
+      overallGlow: 0.9,
+    },
   });
 
   drawBathroomCounterForeground(ctx, 1420, false, t);
   ctx.restore();
 
-  // Non-dominant hand indicator pill in Sub-beat 2A
-  if (!sub2C && sub2B < 0.7) {
+  if (!sub2C && brainZoom < 0.35) {
     drawStudyCard(ctx, {
       x: 540,
       y: 1645,
@@ -348,29 +357,19 @@ function renderBeat2_Toothbrush(ctx, t) {
     });
   }
 
-  // Sub-beat 2B: Magnified Focused Brain Cutaway
-  if (sub2B > 0.05 && !sub2C) {
-    ctx.save();
-    ctx.globalAlpha = sub2B;
-    drawAnatomicalBrain(ctx, {
+  if (brainZoom >= 0.35 && !sub2C) {
+    drawStudyCard(ctx, {
       x: 540,
-      y: 605,
-      scale: 1.26,
-      facing: 1,
-      time: t,
-      showHeadOutline: true,
-      headOutlineAlpha: 0.82,
-      prefrontalGlow: 1.0,
-      motorGlow: 0.95,
-      networkAlpha: 0.85,
-      overallGlow: 0.9,
-      calloutText: 'AUTOPILOT OFF · FULL FOCUS',
-      calloutSub: 'Prefrontal + Motor Cortex Engaged',
+      y: 1625,
+      w: 860,
+      h: 170,
+      title: 'AUTOPILOT OFF · FULL FOCUS',
+      stat: 'Prefrontal + Motor Cortex Engaged',
+      citation: 'Non-dominant practice builds cognitive control',
+      progress: clamp((brainZoom - 0.35) / 0.4, 0, 1),
     });
-    ctx.restore();
   }
 
-  // Sub-beat 2C (30.6..38.6s): Split Study Card — Calm Breath vs. Snapped Insult Icon (Denson et al., 2011)
   if (sub2C) {
     const p = popRange(30.6, 31.2, t, 1.25);
     drawSelfControlSplitCard(ctx, 540, 680, p, t);
@@ -392,7 +391,6 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
   ctx.translate(cx, cy);
   ctx.scale(pop, pop);
 
-  // Left Card: Calm Measured Breath
   ctx.shadowColor = 'rgba(0,0,0,0.55)';
   ctx.shadowBlur = 24;
   ctx.fillStyle = 'rgba(18, 28, 24, 0.95)';
@@ -408,7 +406,6 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
   ctx.textAlign = 'center';
   ctx.fillText('WEAKER-HAND GROUP', -232, -130);
 
-  // Smooth calm sinusoidal breath wave
   ctx.strokeStyle = '#6ee7b7';
   ctx.lineWidth = 6;
   ctx.lineCap = 'round';
@@ -426,7 +423,6 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
   ctx.font = `800 26px 'Inter', sans-serif`;
   ctx.fillText('CALM BREATH ✓', -232, 118);
 
-  // Right Card: Crossed-Out Snapped Insult Speech Burst
   ctx.fillStyle = 'rgba(32, 18, 18, 0.95)';
   drawRoundedRect(ctx, 20, -185, 425, 360, 26);
   ctx.fill();
@@ -438,7 +434,6 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
   ctx.font = `800 22px 'Inter', sans-serif`;
   ctx.fillText('PROVOKED IMPULSE', 232, -130);
 
-  // Jagged angry speech burst icon + symbols "#@!"
   ctx.save();
   ctx.translate(232, -12);
   ctx.fillStyle = 'rgba(239, 68, 68, 0.24)';
@@ -462,7 +457,6 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
   ctx.font = `900 34px 'JetBrains Mono', monospace`;
   ctx.fillText('#@!*', 0, 10);
 
-  // Bold Golden-Green Diagonal "SUPPRESSED / REDUCED" Slash across snap icon
   ctx.strokeStyle = '#f6c453';
   ctx.lineWidth = 8;
   ctx.beginPath();
@@ -480,22 +474,25 @@ function drawSelfControlSplitCard(ctx, cx, cy, pop, time) {
 
 // ============================================================================
 // BEAT 3 (38.60s - 54.75s): Habit 2 — 30 Seconds of Cold Shower Water
-// 3A (38.6..43.0s): Tiled shower stall, warm mist transitions to icy-blue spray + 0:30 timer
-// 3B (43.0..48.2s): Dolly push-in as protagonist gasps wide awake + Brain Noradrenaline surge
-// 3C (48.2..54.75s): Surging Golden NORADRENALINE meter + "-29% SICK DAYS (3,000+ Trial)"
+// 3A (38.6..43.0s): Tiled shower stall push-in as warm mist turns icy blue
+// 3B (43.0..48.2s): 2.15x ZOOM INTO BRAIN Locus Coeruleus Noradrenaline Surge!
+// 3C (48.2..54.75s): Pull back slightly + Noradrenaline meter + "-29% SICK DAYS"
 // ============================================================================
 function renderBeat3_ColdShower(ctx, t) {
   const localT = t - T.H1_END;
   const coldMix = smoothRange(0.8, 2.3, localT);
-  const pushIn = smoothRange(3.6, 8.5, localT);
+  const pushIn = smoothRange(0.2, 4.2, localT);
+  const brainZoom = smoothRange(4.2, 5.4, localT) * (1 - smoothRange(9.2, 10.2, localT));
   const showTrial = t >= 48.1;
+
+  const camScale = showTrial ? 1.25 : lerp(lerp(1.06, 1.32, pushIn), 2.15, brainZoom);
+  const camFocusY = showTrial ? 1090 : lerp(lerp(1160, 1080, pushIn), 1055, brainZoom);
+
+  ctx.save();
+  applyWorldCamera(ctx, t, camScale, 540, camFocusY, 980, 1.0 + coldMix * 0.4);
 
   drawShowerStall(ctx, { time: t, coldMix });
 
-  ctx.save();
-  applyCamera(ctx, lerp(1.04, 1.24, pushIn), 540, lerp(1110, 1020, pushIn));
-
-  // Protagonist in shower stall gasping awake as cold spray hits!
   const armLift = coldMix * 75;
   drawProtagonist(ctx, {
     x: 540,
@@ -507,7 +504,7 @@ function renderBeat3_ColdShower(ctx, t) {
     shiver: coldMix * (1 - smoothRange(8.0, 12.0, localT)),
     leftHandTarget: { x: 660, y: 1290 - armLift },
     rightHandTarget: { x: 420, y: 1290 - armLift },
-    xrayAlpha: smoothRange(4.2, 5.2, localT) * (showTrial ? 0 : 0.72),
+    xrayAlpha: clamp(brainZoom * 0.92, 0, 1),
     brainOpts: {
       noradrenaline: 1.0,
       prefrontalGlow: 0.85,
@@ -517,7 +514,6 @@ function renderBeat3_ColdShower(ctx, t) {
     rimAlpha: 0.85,
   });
 
-  // Frosted lower shower glass partition & crisp water droplets
   ctx.fillStyle = 'rgba(186, 230, 253, 0.12)';
   ctx.fillRect(80, 1340, 920, 580);
   ctx.strokeStyle = 'rgba(186, 230, 253, 0.35)';
@@ -529,7 +525,6 @@ function renderBeat3_ColdShower(ctx, t) {
 
   ctx.restore();
 
-  // 30-Second Cold Timer Ring
   const secLeft = Math.max(0, Math.ceil(30 * (1 - clamp(localT / 14, 0, 1))));
   drawCircularTimer(ctx, {
     x: 190,
@@ -541,7 +536,6 @@ function renderBeat3_ColdShower(ctx, t) {
     color: coldMix > 0.4 ? '#38bdf8' : '#f6c453',
   });
 
-  // Surging Golden NORADRENALINE Meter on Right (43.2s..54.75s)
   if (t >= 43.0) {
     const surge = smoothRange(43.0, 45.6, t);
     ctx.save();
@@ -580,7 +574,6 @@ function renderBeat3_ColdShower(ctx, t) {
     ctx.restore();
   }
 
-  // Sub-beat 3C: Dutch 3,000+ Cold-Shower Trial Card
   if (showTrial) {
     drawStudyCard(ctx, {
       x: 540,
@@ -598,10 +591,9 @@ function renderBeat3_ColdShower(ctx, t) {
 
 // ============================================================================
 // BEAT 4 (54.75s - 69.20s): Habit 3 — Yawn On Purpose
-// 4A (54.75..59.4s): Zoom-in on protagonist at study desk taking a deep intentional yawn
-// 4B (59.4..63.7s): Cool-blue air stream refreshes glowing multi-lobe brain cutaway
-// 4C (63.7..69.2s): Refreshed protagonist + brain sulci cutaway + Winter Snowflake/Thermometer
-//                   badge "THEORY (Tucson, 160 people)" (t = 65.0s is Preview Frame 2!)
+// 4A (54.75..58.6s): Push-in on study desk taking a deep intentional yawn
+// 4B (58.6..63.6s): 2.25x ZOOM INTO HER BRAIN as cool-blue airflow sweeps cortex!
+// 4C (63.6..69.2s): Pull back + Winter Snowflake/Thermometer badge "THEORY (Tucson, 160 people)"
 // ============================================================================
 function renderBeat4_Yawn(ctx, t) {
   const localT = t - T.H2_END;
@@ -609,18 +601,20 @@ function renderBeat4_Yawn(ctx, t) {
   const showBrainRefresh = t >= 58.6;
   const showWinterTheory = t >= 63.6;
 
-  const camZoom = lerp(1.03, 1.13, smoothRange(0, 8.5, localT));
-  drawStudyDeskBg(ctx, { time: t, deskY: 1380 });
+  const pushA = smoothRange(0.2, 3.8, localT);
+  const brainZoom = smoothRange(58.6, 59.7, t) * (1 - smoothRange(63.4, 64.4, t));
+  const camScale = showWinterTheory ? 1.12 : lerp(lerp(1.06, 1.38, pushA), 2.25, brainZoom);
+  const camFocusY = showWinterTheory ? 1080 : lerp(lerp(1140, 1045, pushA), 1015, brainZoom);
 
   ctx.save();
-  // Shift protagonist gently left when brain cutaway appears on upper-right so both breathe cleanly!
-  const charX = showBrainRefresh ? lerp(540, 345, smoothRange(58.6, 59.6, t)) : 540;
-  applyCamera(ctx, camZoom, 540, 1100);
+  applyWorldCamera(ctx, t, camScale, 540, camFocusY, 980, 1.0);
+
+  drawStudyDeskBg(ctx, { time: t, deskY: 1380 });
 
   const yawnWave = isYawning ? smoothRange(0.7, 2.0, localT) * (1 - smoothRange(7.0, 7.8, localT)) : 0;
 
   const anchors = drawProtagonist(ctx, {
-    x: charX,
+    x: 540,
     y: 1405,
     scale: 1.04,
     time: t,
@@ -628,20 +622,26 @@ function renderBeat4_Yawn(ctx, t) {
     expression: yawnWave > 0.35 ? 'yawn' : 'warm',
     headTiltAdd: -0.08 * yawnWave,
     leftHandTarget: yawnWave > 0.3
-      ? { x: charX + 145, y: 1125 - yawnWave * 35 } // Gentle morning stretch
-      : { x: charX + 115, y: 1340 },
+      ? { x: 685, y: 1125 - yawnWave * 35 }
+      : { x: 655, y: 1340 },
     rightHandTarget: yawnWave > 0.3
-      ? { x: charX - 135, y: 1140 - yawnWave * 35 }
-      : { x: charX - 95, y: 1340 },
+      ? { x: 405, y: 1140 - yawnWave * 35 }
+      : { x: 445, y: 1340 },
+    xrayAlpha: clamp(brainZoom * 0.94, 0, 1),
+    brainOpts: {
+      coolingFlow: 0.95,
+      prefrontalGlow: 0.8,
+      networkAlpha: 0.72,
+      overallGlow: 0.9,
+    },
   });
 
-  // Cool-Blue Air Stream Ribbons swirling gently into yawn / refreshing airway!
   if (t >= 56.2 && t < 66.5) {
     const airAlpha = clamp(smoothRange(56.2, 57.2, t) * (1 - smoothRange(65.5, 66.8, t)), 0.35, 1);
     ctx.save();
     for (let a = 0; a < 3; a++) {
       const ay = anchors.mouthY - 12 + a * 12;
-      const grad = ctx.createLinearGradient(charX + 240, ay - 25, anchors.mouthX + 12, ay);
+      const grad = ctx.createLinearGradient(780, ay - 25, anchors.mouthX + 12, ay);
       grad.addColorStop(0, 'rgba(103, 232, 249, 0)');
       grad.addColorStop(0.5, hexToRgba('#67e8f9', 0.72 * airAlpha));
       grad.addColorStop(1, hexToRgba('#bae6fd', 0.9 * airAlpha));
@@ -649,8 +649,8 @@ function renderBeat4_Yawn(ctx, t) {
       ctx.lineWidth = 4.2 - a * 0.8;
       ctx.lineCap = 'round';
       ctx.beginPath();
-      ctx.moveTo(charX + 240, ay - 28 + Math.sin(t * 3 + a) * 16);
-      ctx.quadraticCurveTo(charX + 125, ay + Math.cos(t * 3.5 + a) * 18, anchors.mouthX + 14, ay);
+      ctx.moveTo(780, ay - 28 + Math.sin(t * 3 + a) * 16);
+      ctx.quadraticCurveTo(665, ay + Math.cos(t * 3.5 + a) * 18, anchors.mouthX + 14, ay);
       ctx.stroke();
     }
     ctx.restore();
@@ -659,42 +659,20 @@ function renderBeat4_Yawn(ctx, t) {
   drawStudyDeskForeground(ctx, { deskY: 1385, showRoseDiffuser: false, time: t });
   ctx.restore();
 
-  // Magnified Translucent Multi-Lobe Brain Cutaway with Cool-Blue Airflow & Fresh Blood Refresh!
-  if (showBrainRefresh) {
-    const bPop = popRange(58.6, 59.4, t, 1.2);
-    ctx.save();
-    ctx.globalAlpha = clamp(bPop, 0, 1);
-
-    // Subtle neural projection tether from protagonist's head to brain cutaway
-    ctx.strokeStyle = 'rgba(103, 232, 249, 0.35)';
-    ctx.lineWidth = 2.2;
-    ctx.setLineDash([6, 6]);
-    ctx.beginPath();
-    ctx.moveTo(410, 965);
-    ctx.lineTo(575, 765);
-    ctx.stroke();
-    ctx.setLineDash([]);
-
-    drawAnatomicalBrain(ctx, {
-      x: 710,
-      y: 665,
-      scale: 1.18 * lerp(0.9, 1, bPop),
-      facing: -1,
-      time: t,
-      showHeadOutline: true,
-      headOutlineAlpha: 0.78,
-      coolingFlow: 0.92,
-      prefrontalGlow: 0.78,
-      networkAlpha: 0.72,
-      overallGlow: 0.88,
-      calloutText: 'COOL AIR + FRESH BLOOD',
-      calloutSub: 'Thermoregulatory Wake-Up Hypothesis',
+  if (showBrainRefresh && !showWinterTheory) {
+    drawStudyCard(ctx, {
+      x: 540,
+      y: 1620,
+      w: 860,
+      h: 170,
+      title: 'COOL AIR + FRESH BLOOD',
+      stat: 'Thermoregulatory Wake-Up Hypothesis',
+      citation: 'Deep yawn draws cool air & boosts carotid blood flow',
+      accent: '#67e8f9',
+      progress: clamp((brainZoom - 0.3) / 0.4, 0, 1),
     });
-    ctx.restore();
   }
 
-  // Sub-beat 4C (63.6..69.2s — includes t = 65.0s Preview 2!):
-  // Winter Snowflake + Thermometer Honest Science Badge: "THEORY (Tucson, 160 people)"
   if (showWinterTheory) {
     const p = popRange(63.6, 64.25, t, 1.22);
     drawWinterTheoryBadge(ctx, 540, 1615, p);
@@ -720,14 +698,12 @@ function drawWinterTheoryBadge(ctx, x, y, pop) {
   ctx.lineWidth = 2.8;
   ctx.stroke();
 
-  // Vector Snowflake + Thermometer Emblem on Left
   const ix = -w / 2 + 88;
   ctx.fillStyle = 'rgba(56, 189, 248, 0.16)';
   ctx.beginPath();
   ctx.arc(ix, 0, 56, 0, Math.PI * 2);
   ctx.fill();
 
-  // Crisp 6-spoke vector snowflake
   ctx.save();
   ctx.translate(ix - 14, -6);
   ctx.strokeStyle = '#67e8f9';
@@ -742,7 +718,6 @@ function drawWinterTheoryBadge(ctx, x, y, pop) {
   }
   ctx.restore();
 
-  // Mini vector thermometer next to snowflake
   ctx.save();
   ctx.translate(ix + 24, 4);
   ctx.fillStyle = '#1e293b';
@@ -758,7 +733,6 @@ function drawWinterTheoryBadge(ctx, x, y, pop) {
   ctx.fillRect(-3, -12, 6, 24);
   ctx.restore();
 
-  // Honest Science Copy
   ctx.fillStyle = '#67e8f9';
   ctx.font = `800 21px 'JetBrains Mono', monospace`;
   ctx.textAlign = 'left';
@@ -777,67 +751,73 @@ function drawWinterTheoryBadge(ctx, x, y, pop) {
 
 // ============================================================================
 // BEAT 5 (69.20s - 86.25s): Habit 4 — Exact Same Scent Every Time You Work
-// 5A (69.2..74.1s): Study desk with ceramic rose diffuser emitting pink-gold scent curls
-// 5B (74.1..80.2s): Macro zoom into rose scent wired straight into Hippocampus memory center
-// 5C (80.2..86.25s): Cut to nighttime bedroom — sleeping peacefully as rose scent sparks golden recall nodes
+// 5A (69.2..74.1s): Pan from rose diffuser across desk to protagonist
+// 5B (74.1..80.2s): 2.3x MACRO ZOOM INTO HER BRAIN (Olfactory -> Hippocampus)
+// 5C (80.2..86.25s): Nighttime bedroom push-in — sleeping peacefully as scent sparks recall
 // ============================================================================
 function renderBeat5_RoseScent(ctx, t) {
   const localT = t - T.H3_END;
-  const isBrainMacro = t >= 74.1 && t < 80.2;
   const isSleepScene = t >= 80.2;
 
   if (!isSleepScene) {
+    const panP = smoothRange(0.2, 4.6, localT);
+    const brainZoom = smoothRange(74.1, 75.2, t);
+    const camScale = lerp(lerp(1.12, 1.32, panP), 2.30, brainZoom);
+    const camFocusX = lerp(lerp(635, 495, panP), 470, brainZoom);
+    const camFocusY = lerp(lerp(1190, 1080, panP), 1015, brainZoom);
+
+    ctx.save();
+    applyWorldCamera(ctx, t, camScale, camFocusX, camFocusY, 980, 1.0);
+
     drawStudyDeskBg(ctx, { time: t, deskY: 1385 });
 
-    const macroBlend = smoothRange(74.1, 74.9, t);
-    ctx.save();
-    applyCamera(ctx, lerp(1.03, 1.15, smoothRange(0, 4.8, localT)), 540, 1100);
-
     drawProtagonist(ctx, {
-      x: lerp(470, 320, macroBlend),
+      x: 470,
       y: 1405,
       scale: 1.04,
       time: t,
       facing: 1,
       expression: 'focus',
-      leftHandTarget: { x: lerp(550, 400, macroBlend), y: 1368 },
-      rightHandTarget: { x: lerp(395, 250, macroBlend), y: 1368 },
+      leftHandTarget: { x: 550, y: 1368 },
+      rightHandTarget: { x: 395, y: 1368 },
+      xrayAlpha: clamp(brainZoom * 0.95, 0, 1),
+      brainOpts: {
+        hippocampusGlow: 1.0,
+        prefrontalGlow: 0.75,
+        networkAlpha: 0.8,
+        overallGlow: 0.92,
+      },
     });
 
     drawStudyDeskForeground(ctx, { deskY: 1385, showRoseDiffuser: true, time: t });
     ctx.restore();
 
-    if (isBrainMacro) {
-      const pop = popRange(74.1, 74.8, t, 1.2);
-      drawAnatomicalBrain(ctx, {
-        x: 615,
-        y: 675,
-        scale: 1.42 * pop,
-        facing: 1,
-        time: t,
-        showHeadOutline: true,
-        headOutlineAlpha: 0.85,
-        hippocampusGlow: 1.0,
-        prefrontalGlow: 0.75,
-        networkAlpha: 0.78,
-        overallGlow: 0.92,
-        calloutText: 'DIRECT WIRE → HIPPOCAMPUS',
-        calloutSub: 'Olfactory Bulb Bypasses Thalamus Into Memory Center',
+    if (brainZoom > 0.35) {
+      drawStudyCard(ctx, {
+        x: 540,
+        y: 1625,
+        w: 880,
+        h: 175,
+        title: 'DIRECT WIRE → HIPPOCAMPUS',
+        stat: 'Olfactory Bulb Bypasses Thalamus',
+        citation: 'Scent signals travel straight into the brain’s memory center',
+        accent: '#f472b6',
+        progress: clamp((brainZoom - 0.35) / 0.4, 0, 1),
       });
-      drawRoseScentCurls(ctx, 845, 1120, 815, 730, t, 1.0);
     }
   } else {
-    // Sub-beat 5C (80.2..86.25s): Nighttime Bedroom — Peaceful Sleep + Rose Scent Memory Reactivation!
+    const sleepZoom = smoothRange(80.2, 85.5, t);
+    ctx.save();
+    applyWorldCamera(ctx, t, lerp(1.06, 1.48, sleepZoom), lerp(520, 440, sleepZoom), lerp(1120, 1080, sleepZoom), 980, 0.7);
+
     const bg = ctx.createLinearGradient(0, 0, 0, 1920);
     bg.addColorStop(0, '#101322');
     bg.addColorStop(1, '#090b14');
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, 1080, 1920);
 
-    // Moonlight window glow + twinkling dust motes
     drawDustMotes(ctx, t, 22, { x: 100, y: 400, w: 880, h: 900 }, '#fbcfe8', 0.55);
 
-    // Cozy Bed Headboard, Linen Pillow & Sleeping Protagonist
     ctx.save();
     ctx.fillStyle = '#242232';
     drawRoundedRect(ctx, 90, 1050, 900, 460, 36);
@@ -846,18 +826,22 @@ function renderBeat5_RoseScent(ctx, t) {
     drawRoundedRect(ctx, 165, 1145, 420, 210, 48);
     ctx.fill();
 
-    // Protagonist resting peacefully on pillow (eyes closed via 'yawn'/'splash' crescent? Let's draw peaceful closed eyes via slight tilt!)
     drawProtagonist(ctx, {
       x: 385,
       y: 1580,
       scale: 1.02,
       time: t,
       facing: 1,
-      expression: 'splash', // gentle downward closed-lid crescents + calm mouth!
+      expression: 'splash',
       headTiltAdd: -0.22,
+      xrayAlpha: 0.92,
+      brainOpts: {
+        hippocampusGlow: 1.0,
+        networkAlpha: 1.0,
+        overallGlow: 0.95,
+      },
     });
 
-    // Warm quilted duvet pulled comfortably up to chest
     const duvet = ctx.createLinearGradient(110, 1340, 970, 1740);
     duvet.addColorStop(0, '#46546b');
     duvet.addColorStop(1, '#273040');
@@ -866,46 +850,44 @@ function renderBeat5_RoseScent(ctx, t) {
     ctx.fill();
     ctx.restore();
 
-    // Bedside Rose Diffuser + Pink-Gold Curls sparking Golden Recall Nodes in Brain!
-    drawRoseScentCurls(ctx, 885, 1290, 620, 680, t, 1.0);
+    drawRoseScentCurls(ctx, 885, 1290, 440, 1180, t, 1.0);
+    ctx.restore();
 
-    drawAnatomicalBrain(ctx, {
-      x: 615,
-      y: 635,
-      scale: 1.28,
-      facing: 1,
-      time: t,
-      showHeadOutline: true,
-      headOutlineAlpha: 0.76,
-      hippocampusGlow: 1.0,
-      networkAlpha: 1.0,
-      overallGlow: 0.95,
-      calloutText: 'SLEEP MEMORY REACTIVATION',
-      calloutSub: 'Rasch et al. (2007, Science) · Rose Odor Boosted Recall',
+    drawStudyCard(ctx, {
+      x: 540,
+      y: 1625,
+      w: 880,
+      h: 175,
+      title: 'SLEEP MEMORY REACTIVATION',
+      stat: 'Rose Odor Boosted Next-Day Recall',
+      citation: 'Rasch et al. (2007, Science) · Hippocampal memory consolidation',
+      accent: '#f472b6',
+      progress: popRange(80.3, 80.9, t),
     });
   }
 }
 
 // ============================================================================
 // BEAT 6 (86.25s - 102.70s): Habit 5 — Sit 3 Minutes Without Your Phone
-// 6A (86.25..89.9s): Living room armchair — sets phone face-down on side table + 3:00 timer
-// 6B (89.9..93.5s): Slow dolly zoom-in on calm settled attention + golden prefrontal focus
-// 6C (93.5..102.7s): Humorous side-card: "12 / 18 MEN" pressing electric-shock button (Wilson et al., 2014)
+// 6A (86.25..89.8s): Pan following hand placing phone face-down on side table
+// 6B (89.8..93.5s): 2.05x ZOOM INTO CALM BRAIN (Prefrontal regulation)
+// 6C (93.5..102.7s): Pull back + "12 / 18 MEN" Electric-Shock Button Card (Wilson et al., 2014)
 // ============================================================================
 function renderBeat6_NoPhone(ctx, t) {
   const localT = t - T.H4_END;
   const placeDown = smoothRange(0.3, 1.7, localT);
-  const focusZoom = smoothRange(3.4, 7.0, localT);
+  const brainZoom = smoothRange(3.4, 4.6, localT) * (1 - smoothRange(7.0, 7.8, localT));
   const showShockCard = t >= 93.4;
+
+  const camScale = showShockCard ? 1.04 : lerp(lerp(1.06, 1.24, placeDown), 2.05, brainZoom);
+  const camFocusX = showShockCard ? 540 : lerp(lerp(590, 510, placeDown), 450, brainZoom);
+  const camFocusY = showShockCard ? 1240 : lerp(1220, 1040, brainZoom);
+
+  ctx.save();
+  applyWorldCamera(ctx, t, camScale, camFocusX, camFocusY, 980, 0.85);
 
   drawLivingRoom(ctx, { time: t, floorY: 1680, showArmchair: true });
 
-  ctx.save();
-  const camS = showShockCard ? 0.94 : lerp(1.02, 1.18, focusZoom);
-  const camX = showShockCard ? 660 : 510;
-  applyCamera(ctx, camS, camX, 1200);
-
-  // Right arm reaches over to place phone face-down on side table (x=775, y=1468), then settles in lap!
   const settleBack = smoothRange(2.0, 3.2, localT);
   const handToTableX = lerp(560, 765, placeDown);
   const handFinalX = lerp(handToTableX, 535, settleBack);
@@ -923,15 +905,14 @@ function renderBeat6_NoPhone(ctx, t) {
     leftHandTarget: { x: handFinalX, y: handFinalY },
     leftHandProp: settleBack < 0.15 ? 'phone' : null,
     rightHandTarget: { x: 365, y: 1410 },
-    xrayAlpha: focusZoom * (showShockCard ? 0.35 : 0.78),
+    xrayAlpha: clamp(brainZoom * 0.92, 0, 1),
     brainOpts: {
       prefrontalGlow: 1.0,
-      overallGlow: 0.85,
-      networkAlpha: 0.7,
+      overallGlow: 0.88,
+      networkAlpha: 0.75,
     },
   });
 
-  // Face-down smartphone resting cleanly on walnut side table once placed!
   if (settleBack >= 0.1) {
     ctx.fillStyle = '#1e293b';
     drawRoundedRect(ctx, 755, 1462, 68, 12, 4);
@@ -943,7 +924,6 @@ function renderBeat6_NoPhone(ctx, t) {
 
   ctx.restore();
 
-  // 3:00 Countdown Ring Timer
   const remSec = Math.max(158, 180 - Math.floor(localT * 2.2));
   const mm = Math.floor(remSec / 60);
   const ss = String(remSec % 60).padStart(2, '0');
@@ -957,7 +937,6 @@ function renderBeat6_NoPhone(ctx, t) {
     color: '#f6c453',
   });
 
-  // Sub-beat 6C (93.4..102.7s): Humorous "12 / 18 MEN" Electric-Shock Button Card!
   if (showShockCard) {
     const p = popRange(93.4, 94.1, t, 1.25);
     drawElectricShockStudyCard(ctx, 540, 825, p, t);
@@ -988,7 +967,6 @@ function drawElectricShockStudyCard(ctx, cx, cy, pop, t) {
   ctx.textAlign = 'left';
   ctx.fillText('UNIV. OF VIRGINIA STUDY · WILSON ET AL. (2014, SCIENCE)', -w / 2 + 44, -h / 2 + 52, w - 88);
 
-  // Left half: 12 / 18 Men Silhouette Grid (12 glowing cyan-amber shocked icons vs 6 calm slate)
   ctx.fillStyle = '#ffffff';
   ctx.font = `900 54px 'Inter', sans-serif`;
   ctx.fillText('12 / 18 MEN', -w / 2 + 44, -h / 2 + 122);
@@ -1012,18 +990,15 @@ function drawElectricShockStudyCard(ctx, cx, cy, pop, t) {
     ctx.fill();
   }
 
-  // Right half: Vector Hand Pressing Red/Cyan Electric-Shock Button + Jagged Lightning Sparks!
   const zapActive = t >= 98.1 && Math.sin(t * 26) > -0.2;
   const btnX = 245;
   const btnY = 48;
   const press = t >= 97.9 ? Math.abs(Math.sin(t * 6)) * 10 : 0;
 
-  // Button base pedestal
   ctx.fillStyle = '#334155';
   drawRoundedRect(ctx, btnX - 105, btnY + 26, 210, 44, 16);
   ctx.fill();
 
-  // Glowing Shock Dome Button
   ctx.fillStyle = zapActive ? '#38bdf8' : '#ef4444';
   ctx.shadowColor = zapActive ? '#38bdf8' : '#ef4444';
   ctx.shadowBlur = zapActive ? 28 : 14;
@@ -1031,12 +1006,10 @@ function drawElectricShockStudyCard(ctx, cx, cy, pop, t) {
   ctx.fill();
   resetShadow(ctx);
 
-  // Finger pressing button from above
   ctx.fillStyle = '#eab28f';
   drawRoundedRect(ctx, btnX - 20, btnY - 120 + press, 40, 102, 20);
   ctx.fill();
 
-  // Jagged Lightning Bolt Sparks when pressed!
   if (t >= 97.9) {
     ctx.strokeStyle = '#fde047';
     ctx.lineWidth = 5;
@@ -1056,20 +1029,25 @@ function drawElectricShockStudyCard(ctx, cx, cy, pop, t) {
 
 // ============================================================================
 // BEAT 7 (102.70s - 117.55s): Habit 6 — Hold a 30-Second Plank Before a Hard Task
-// 7A (102.7..106.5s): Living room rug low side-profile tracking zoom + 0-30s ring timer
-// 7B (106.5..110.0s): Dual Chest Heart-Pump + Brain Prefrontal X-ray
-// 7C (110.0..117.55s): Honest note badge: "10-min exercise proven · 30s plank untested directly"
+// 7A (102.7..106.4s): Low-angle tracking pan along the plank
+// 7B (106.4..110.0s): 1.95x ZOOM INTO CHEST HEART-PUMP + PREFRONTAL BRAIN X-RAY
+// 7C (110.0..117.55s): Pull back + Honest note badge
 // ============================================================================
 function renderBeat7_Plank(ctx, t) {
   const localT = t - T.H5_END;
-  const trackZoom = smoothRange(0, 8.0, localT);
+  const trackPan = smoothRange(0, 3.6, localT);
+  const xrayZoom = smoothRange(3.6, 4.7, localT) * (1 - smoothRange(7.1, 8.0, localT));
   const xrayAmt = smoothRange(3.6, 4.6, localT);
   const showHonestBadge = t >= 109.9;
 
-  drawLivingRoom(ctx, { time: t, floorY: 1470 });
+  const camScale = showHonestBadge ? 1.12 : lerp(lerp(1.06, 1.32, trackPan), 1.95, xrayZoom);
+  const camFocusX = showHonestBadge ? 540 : lerp(lerp(420, 620, trackPan), 720, xrayZoom);
+  const camFocusY = showHonestBadge ? 1240 : lerp(1280, 1250, xrayZoom);
 
   ctx.save();
-  applyCamera(ctx, lerp(1.02, 1.18, trackZoom), lerp(520, 565, trackZoom), 1240);
+  applyWorldCamera(ctx, t, camScale, camFocusX, camFocusY, 980, 1.0);
+
+  drawLivingRoom(ctx, { time: t, floorY: 1470 });
   drawProtagonistPlank(ctx, {
     cx: 535,
     floorY: 1455,
@@ -1077,9 +1055,9 @@ function renderBeat7_Plank(ctx, t) {
     time: t,
     xrayAlpha: xrayAmt,
   });
+
   ctx.restore();
 
-  // 0s -> 30s Count-Up Plank Ring Timer
   const plankSec = Math.min(30, Math.floor(localT * 2.4) + 1);
   drawCircularTimer(ctx, {
     x: 210,
@@ -1122,20 +1100,23 @@ function renderBeat7_Plank(ctx, t) {
 
 // ============================================================================
 // BEAT 8 (117.55s - 127.20s): Habit 7 — Splash Cold Water on Your Face
-// 8A (117.55..121.0s): Bathroom sink — zooms in as protagonist splashes cold water + droplets
-// 8B (121.0..127.2s): Chest/Vagus HUD showing BPM dropping rapidly ("DIVING REFLEX · ROCK SOLID")
+// 8A (117.55..121.0s): Punchy zoom-in on bathroom sink splash
+// 8B (121.0..127.2s): 1.95x ZOOM INTO BRAINSTEM VAGUS CALM + Diving Reflex BPM HUD
 // ============================================================================
 function renderBeat8_ColdSplash(ctx, t) {
   const localT = t - T.H6_END;
-  const zoom = lerp(1.04, 1.2, smoothRange(0, 6.0, localT));
+  const pushA = smoothRange(0, 3.2, localT);
+  const brainZoom = smoothRange(3.2, 4.4, localT);
   const showHUD = t >= 120.8;
+
+  const camScale = lerp(lerp(1.08, 1.45, pushA), 1.95, brainZoom);
+  const camFocusY = lerp(1120, 1040, clamp(pushA + brainZoom, 0, 1));
+
+  ctx.save();
+  applyWorldCamera(ctx, t, camScale, 540, camFocusY, 980, 1.0);
 
   drawBathroomVanity(ctx, { time: t, vanityY: 1410 });
 
-  ctx.save();
-  applyCamera(ctx, zoom, 540, 1080);
-
-  // Rhythmic splash motion from basin up to cheeks!
   const splashCycle = clamp(Math.sin(localT * 2.6) * 0.5 + 0.5, 0, 1);
   const cupY = lerp(1360, 1050, easeInOutCubic(splashCycle));
 
@@ -1151,11 +1132,16 @@ function renderBeat8_ColdSplash(ctx, t) {
     rightHandTarget: { x: 490, y: cupY },
     leftHandProp: 'cupWater',
     rightHandProp: 'cupWater',
+    xrayAlpha: clamp(brainZoom * 0.85, 0, 1),
+    brainOpts: {
+      vagusCalm: 1.0,
+      coolingFlow: 0.6,
+      overallGlow: 0.85,
+    },
     rimColor: '#38bdf8',
     rimAlpha: 0.85,
   });
 
-  // Crisp Vector Cold Water Splash Arcs & Airborne Droplets around Face!
   if (splashCycle > 0.38) {
     ctx.save();
     const burst = (splashCycle - 0.38) / 0.62;
@@ -1175,14 +1161,13 @@ function renderBeat8_ColdSplash(ctx, t) {
   drawBathroomCounterForeground(ctx, 1410, true, t);
   ctx.restore();
 
-  // Sub-beat 8B (120.8..127.2s): Mammalian Diving Reflex HUD — BPM Dropping Rapidly (92 -> 61 BPM)!
   if (showHUD) {
     const dropP = smoothRange(121.0, 124.8, t);
     const bpm = Math.round(lerp(92, 61, dropP));
     const pop = popRange(120.8, 121.35, t, 1.22);
 
     ctx.save();
-    ctx.translate(540, 610);
+    ctx.translate(540, 1610);
     ctx.scale(pop, pop);
 
     ctx.shadowColor = 'rgba(0,0,0,0.58)';
@@ -1200,7 +1185,6 @@ function renderBeat8_ColdSplash(ctx, t) {
     ctx.textAlign = 'left';
     ctx.fillText('MAMMALIAN DIVING REFLEX · VAGUS NERVE', -386, -92);
 
-    // Live ECG Waveform widening (slowing frequency) as BPM drops!
     ctx.strokeStyle = '#6ee7b7';
     ctx.lineWidth = 4;
     ctx.beginPath();
@@ -1218,7 +1202,6 @@ function renderBeat8_ColdSplash(ctx, t) {
     }
     ctx.stroke();
 
-    // Large BPM Readout on Right
     ctx.fillStyle = '#ffffff';
     ctx.font = `900 82px 'JetBrains Mono', monospace`;
     ctx.textAlign = 'right';
@@ -1233,18 +1216,16 @@ function renderBeat8_ColdSplash(ctx, t) {
 
 // ============================================================================
 // BEAT 9 (127.20s - 142.80s): Habit 8 — Gratitude Out Loud in the Mirror
-// 9A (127.2..131.0s): Bathroom mirror close-up — warm eye contact + golden voice ripples
-// 9B (131.0..136.4s): Citation card: "27 STUDIES · MEASURABLE MOOD LIFT (Cregg & Cheavens, 2020)"
-// 9C (136.4..142.8s): Intimate push-in + honest mirror-eye-contact badge
+// Continuous intimate mirror push-in (1.20x -> 1.62x) with golden voice ripples
 // ============================================================================
 function renderBeat9_MirrorGratitude(ctx, t) {
   const localT = t - T.H7_END;
-  const zoom = lerp(1.18, 1.32, smoothRange(0, 14.5, localT));
-
-  drawBathroomVanity(ctx, { time: t, vanityY: 1510, closeMirror: true });
+  const zoom = lerp(1.20, 1.62, smoothRange(0, 14.5, localT));
 
   ctx.save();
-  applyCamera(ctx, zoom, 540, 1030);
+  applyWorldCamera(ctx, t, zoom, 540, 1060, 980, 0.75);
+
+  drawBathroomVanity(ctx, { time: t, vanityY: 1510, closeMirror: true });
 
   const anchors = drawProtagonist(ctx, {
     x: 540,
@@ -1259,7 +1240,6 @@ function renderBeat9_MirrorGratitude(ctx, t) {
     rimAlpha: 0.9,
   });
 
-  // Golden Acoustic Ripple Waves radiating warmly from her mouth!
   ctx.save();
   for (let r = 0; r < 4; r++) {
     const prog = ((t * 0.72 + r * 0.25) % 1);
@@ -1307,19 +1287,18 @@ function renderBeat9_MirrorGratitude(ctx, t) {
 
 // ============================================================================
 // BEAT 10 (142.80s - 157.42s): Daily Repetition Takeaway & "Send This" Share Card
-// 10A (142.8..153.1s): Protagonist smiling calmly + 8 habit icons orbiting glowing golden brain
-// 10B (153.1..157.42s): Clean editorial "Send this" share card outro
 // ============================================================================
 function renderBeat10_TakeawayOutro(ctx, t) {
   const isShareCard = t >= 153.0;
 
-  drawLivingRoom(ctx, { time: t, floorY: 1730 });
-
   if (!isShareCard) {
     const localT = t - T.H8_END;
-    const pullBack = smoothRange(0, 3.5, localT);
+    const pullBack = smoothRange(0, 3.8, localT);
 
-    // Radiant Fully Connected Multi-Lobe Golden Anatomical Brain + 8 Orbiting Habit Icons!
+    ctx.save();
+    applyWorldCamera(ctx, t, lerp(1.22, 1.04, pullBack), 540, 1020, 980, 0.7);
+    drawLivingRoom(ctx, { time: t, floorY: 1730 });
+
     drawAnatomicalBrain(ctx, {
       x: 540,
       y: 720,
@@ -1337,8 +1316,6 @@ function renderBeat10_TakeawayOutro(ctx, t) {
       overallGlow: 1.0,
     });
 
-    // 8 Orbiting Golden Habit Badges around the Brain!
-    const habitGlyphs = ['🪥', '🚿', '😮‍💨', '🌹', '📵', '⏱️', '💧', '🪞'];
     const habitShort = ['Brush', 'Cold', 'Yawn', 'Scent', 'Quiet', 'Plank', 'Splash', 'Mirror'];
     for (let i = 0; i < 8; i++) {
       const ang = (i / 8) * Math.PI * 2 + t * 0.38;
@@ -1366,7 +1343,6 @@ function renderBeat10_TakeawayOutro(ctx, t) {
       ctx.restore();
     }
 
-    // Protagonist smiling warmly below with relaxed continuous breathing
     drawProtagonist(ctx, {
       x: 540,
       y: 1625,
@@ -1375,8 +1351,10 @@ function renderBeat10_TakeawayOutro(ctx, t) {
       facing: 0,
       expression: 'warm',
     });
+
+    ctx.restore();
   } else {
-    // Sub-beat 10B (153.0..157.42s): Clean "Send This" Share Card Outro!
+    drawLivingRoom(ctx, { time: t, floorY: 1730 });
     const pop = popRange(153.0, 153.65, t, 1.18);
     const pulse = 1 + 0.03 * Math.sin(t * 5.2);
 
@@ -1396,7 +1374,6 @@ function renderBeat10_TakeawayOutro(ctx, t) {
     ctx.lineWidth = 3.5;
     ctx.stroke();
 
-    // Glowing Brain Emblem at Top of Share Card
     drawAnatomicalBrain(ctx, {
       x: 0,
       y: -215,
@@ -1420,7 +1397,6 @@ function renderBeat10_TakeawayOutro(ctx, t) {
     ctx.fillText('Send this to someone who', 0, 92);
     ctx.fillText('thinks they’re too old to change.', 0, 148);
 
-    // Golden Share CTA Pill with Crisp Vector Paper-Plane Icon!
     ctx.save();
     ctx.translate(0, 295);
     ctx.scale(pulse, pulse);
@@ -1431,7 +1407,6 @@ function renderBeat10_TakeawayOutro(ctx, t) {
     ctx.fill();
     resetShadow(ctx);
 
-    // Paper-plane vector icon
     ctx.save();
     ctx.translate(-145, 0);
     ctx.fillStyle = '#15110e';
