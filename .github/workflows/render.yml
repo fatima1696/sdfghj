@@ -55,6 +55,7 @@ jobs:
           echo "Rendered MP4 duration: ${MP4_DUR}s"
 
       - name: Upload output.mp4 artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: brain-habits-explainer-mp4
